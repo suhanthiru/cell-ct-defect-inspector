@@ -1,6 +1,13 @@
 # Cell CT Defect Inspector
 
-A reproducible battery inspection demo for synthetic CT-like volumes. It compares a classical detector and a 2.5D PyTorch U-Net, estimates physical dimensions, and presents the result in a local FastAPI review tool. The acquisition simulator adds blur, noise, rings and streaks in image space. It does not implement X-ray projection or CT reconstruction.
+A reproducible battery inspection project with a FastAPI review tool, 2.5D PyTorch defect segmentation, and separate dimensional checks on one public XCT specimen. The simulated detection studies use both image-space artifacts and a monoenergetic forward-projection and filtered-backprojection path.
+
+## Latest validation
+
+- **Synthetic defects.** On 96 fresh holdout volumes, the mixed-acquisition model matched 84 of 84 lesions versus 81 of 84 for the frozen original model. False positives fell from 94 to 73 across the same scans. Each model ran at its frozen operating point. The reconstruction-only subgroup gained one detection and three false positives. [Projection benchmark and limitations](projection-results.md)
+- **Real-scan metrology.** A separate barrel check measured 14 of 20 sampled slices from one public cell XCT specimen and held six slices whose walls could not be measured reliably. Median estimated wall thickness was 0.269 mm. The largest diameter span across three intensity thresholds was 0.0085 mm. [Public XCT protocol, data attribution and results](evidence/public-xct/)
+
+## Original synthetic benchmark
 
 | Detector | Held-out lesions found | False positives per volume | Voxel Dice |
 |---|---:|---:|---:|
@@ -23,7 +30,7 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
 python -m pip install -e '.[test]'
-python -m cell_ct serve
+python -m cell_ct serve --run evidence/projection-study
 ```
 
 Open [the local viewer](http://127.0.0.1:8765). Choose a defective, healthy, or poor-acquisition fixture. Switch between axial, coronal, and sagittal planes and compare the original scan against predictions or the synthetic labels. An indication jumps to its axial slice. The deliberately poor fixture triggers a quality hold and suppresses measurements and predictions. A local API explorer is available at [`/docs`](http://127.0.0.1:8765/docs).

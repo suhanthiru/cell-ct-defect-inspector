@@ -1,0 +1,95 @@
+{
+  "profile": "projection-study",
+  "dataset_seed": 261892,
+  "torch_seed": 51013,
+  "threads": 2,
+  "epochs": 16,
+  "training_volumes": 120,
+  "validation_volumes": 42,
+  "samples_per_volume_per_epoch": 6,
+  "augmentation": "flips and global contrast/offset jitter",
+  "parameters": 13809,
+  "best_validation_dice": 0.6864017729935096,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.3560235778490701,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1908199270566304,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.0705441147089005,
+      "validation_dice": 0.46007558210410826
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8903877605994542,
+      "validation_dice": 0.33285746487339396
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6312294279535612,
+      "validation_dice": 0.43492518958803034
+    },
+    {
+      "epoch": 6,
+      "loss": 0.4774695153037707,
+      "validation_dice": 0.5638573965305286
+    },
+    {
+      "epoch": 7,
+      "loss": 0.3386551544070244,
+      "validation_dice": 0.5543303184239872
+    },
+    {
+      "epoch": 8,
+      "loss": 0.3428562750418981,
+      "validation_dice": 0.5265142587791657
+    },
+    {
+      "epoch": 9,
+      "loss": 0.28411425575613974,
+      "validation_dice": 0.6070811744386874
+    },
+    {
+      "epoch": 10,
+      "loss": 0.2895429961383343,
+      "validation_dice": 0.60770847932726
+    },
+    {
+      "epoch": 11,
+      "loss": 0.23674017066756883,
+      "validation_dice": 0.6275129236071223
+    },
+    {
+      "epoch": 12,
+      "loss": 0.2189313846329848,
+      "validation_dice": 0.6595777469563877
+    },
+    {
+      "epoch": 13,
+      "loss": 0.21334867365658283,
+      "validation_dice": 0.6323529411764706
+    },
+    {
+      "epoch": 14,
+      "loss": 0.2076922280093034,
+      "validation_dice": 0.6502995762092649
+    },
+    {
+      "epoch": 15,
+      "loss": 0.20942120713492235,
+      "validation_dice": 0.674732872407291
+    },
+    {
+      "epoch": 16,
+      "loss": 0.19126008115708829,
+      "validation_dice": 0.6864017729935096
+    }
+  ]
+}

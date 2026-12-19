@@ -6,6 +6,8 @@ COPY pyproject.toml ./
 COPY cell_ct ./cell_ct
 RUN pip install .
 COPY evidence/study/model.pt evidence/study/calibration.json ./evidence/study/
+COPY evidence/projection-study/model.pt evidence/projection-study/calibration.json ./evidence/projection-study/
 USER 65534:65534
 EXPOSE 8765
 ENTRYPOINT ["python", "-m", "cell_ct", "serve", "--host", "0.0.0.0"]
+CMD ["--run", "evidence/projection-study"]

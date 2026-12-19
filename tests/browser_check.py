@@ -54,10 +54,41 @@ def verify(url: str, chromium: str | None, output: Path) -> None:
     print("Verified desktop and mobile layouts, fixture selection, slice navigation, overlays, and quality hold.")
 
 
+def verify_projection(url: str, chromium: str | None, output: Path) -> None:
+    output.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(executable_path=chromium)
+        page = browser.new_page(viewport={"width": 1440, "height": 900}, device_scale_factor=1)
+        page.goto(url, wait_until="networkidle")
+        expect(page.locator("#fixture")).to_have_value("projection")
+        expect(page.locator("#quality")).to_contain_text("views · FBP")
+        expect(page.locator("#measurement")).to_contain_text("Calibrated Ø half-width")
+        expect(page.locator("#measurement-note")).to_be_hidden()
+        page.locator("#source-image").evaluate("(img) => img.decode()")
+        page.locator("#overlay-image").evaluate("(img) => img.decode()")
+        page.screenshot(path=output / "projection-inspection.png", full_page=True)
+        page.locator("#method").select_option("legacy-unet")
+        expect(page.locator("#overlay-image")).to_have_attribute(
+            "src", re.compile(r"/api/cases/projection/slice/axial/\d+\?layer=prediction&method=legacy-unet"),
+        )
+        page.locator("#fixture").select_option("projection-poor")
+        expect(page.locator("#decision")).to_have_text("Review acquisition")
+        expect(page.locator("#measurement-note")).to_be_visible()
+        expect(page.locator("#indications")).to_be_empty()
+        page.locator("#source-image").evaluate("(img) => img.decode()")
+        page.locator("#overlay-image").evaluate("(img) => img.decode()")
+        page.screenshot(path=output / "projection-quality-hold.png", full_page=True)
+        page.set_viewport_size({"width": 390, "height": 844})
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+        browser.close()
+    print("Projection review workflow verified with a detector switch, calibrated dimensions and a low-dose quality hold.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:8765")
     parser.add_argument("--chromium")
     parser.add_argument("--output", type=Path, default=Path("evidence/study"))
+    parser.add_argument("--projection", action="store_true")
     args = parser.parse_args()
-    verify(args.url, args.chromium, args.output)
+    (verify_projection if args.projection else verify)(args.url, args.chromium, args.output)

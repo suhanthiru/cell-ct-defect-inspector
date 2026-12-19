@@ -66,15 +66,23 @@ function showReport(result) {
   byId("scan-spacing").textContent = result.spacing_zyx_mm.map(value => number(value, 3)).join(" × ")
     + " mm spacing · Z / Y / X";
   metrics(byId("quality"), [
+    ["Acquisition model", result.acquisition?.model === "beer-lambert-poisson-parallel-beam-fbp"
+      ? `${result.acquisition.projection_views} views · FBP`
+      : result.acquisition?.model === "image-space-approximation" ? "Image-space fixture" : "Imported"],
     ["Background noise σ", number(result.quality.background_noise_sigma, 3)],
     ["Shell-to-air contrast", number(result.quality.shell_air_contrast, 3)]
   ]);
   byId("quality-message").hidden = !result.quality.reasons.length;
   byId("quality-message").textContent = result.quality.reasons.join(" · ");
   const measured = result.dimensions;
+  const intervals = result.metrology_calibration_intervals;
   metrics(byId("measurement"), measured ? [
     ["Equivalent outer diameter", `${number(measured.outer_equivalent_diameter_mm)} mm`],
     ["Median radial shell thickness", `${number(measured.radial_shell_thickness_mm)} mm`],
+    ...(intervals ? [
+      ["Calibrated Ø half-width", `±${number(intervals.diameter.half_width_mm, 3)} mm`],
+      ["Calibrated wall half-width", `±${number(intervals.shell.half_width_mm, 3)} mm`]
+    ] : []),
     ["Usable measurement rays", `${measured.valid_rays} / ${measured.total_rays}`]
   ] : []);
   byId("measurement-note").hidden = Boolean(measured);
@@ -136,7 +144,8 @@ byId("upload").addEventListener("change", async (event) => {
   event.target.value = "";
 });
 
-jsonRequest("/api/fixtures").then((items) => {
+Promise.all([jsonRequest("/api/fixtures"), jsonRequest("/api/methods")]).then(([items, detectors]) => {
   items.forEach(addFixture);
+  detectors.forEach((item) => method.add(new Option(item.name, item.id)));
   return loadFixture();
 }, showError);

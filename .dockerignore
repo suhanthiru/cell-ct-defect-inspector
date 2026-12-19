@@ -1,5 +1,7 @@
 .git
 .venv
+build
+dist
 data
 runs
 **/__pycache__

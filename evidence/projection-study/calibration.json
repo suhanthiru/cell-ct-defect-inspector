@@ -1,0 +1,4864 @@
+{
+  "curve": [
+    {
+      "threshold": 0.12,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 56,
+        "false_positives": 21,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.7272727272727273,
+        "false_positives_per_volume": 0.328125,
+        "voxel_dice": 0.7114076898633619
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 5,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7368421052631579,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.7202301903497123
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 16,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.4666666666666667,
+          "false_positives_per_volume": 1.0,
+          "voxel_dice": 0.7316529109971002
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7138319376263356
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6689085906450627
+        }
+      }
+    },
+    {
+      "threshold": 0.12,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 12,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8208955223880597,
+        "false_positives_per_volume": 0.1875,
+        "voxel_dice": 0.7134652201659222
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7239154616240266
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 11,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.56,
+          "false_positives_per_volume": 0.6875,
+          "voxel_dice": 0.737410071942446
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7138319376263356
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6660539215686274
+        }
+      }
+    },
+    {
+      "threshold": 0.12,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 9,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.859375,
+        "false_positives_per_volume": 0.140625,
+        "voxel_dice": 0.7150166282936813
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7239154616240266
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 8,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6363636363636364,
+          "false_positives_per_volume": 0.5,
+          "voxel_dice": 0.7430901676483915
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7138319376263356
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6660539215686274
+        }
+      }
+    },
+    {
+      "threshold": 0.12,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 6,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9016393442622951,
+        "false_positives_per_volume": 0.09375,
+        "voxel_dice": 0.7171723651292579
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7239154616240266
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 5,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7368421052631579,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.7510877032287612
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7138319376263356
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6660539215686274
+        }
+      }
+    },
+    {
+      "threshold": 0.12,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 4,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9310344827586207,
+        "false_positives_per_volume": 0.0625,
+        "voxel_dice": 0.717780352774559
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7239154616240266
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.8235294117647058,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.7569813062543272
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7094712376525276
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6660539215686274
+        }
+      }
+    },
+    {
+      "threshold": 0.12,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 1,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 0.9814814814814815,
+        "false_positives_per_volume": 0.015625,
+        "voxel_dice": 0.7198549410698096
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7276386404293381
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7612570356472795
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7094712376525276
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6660539215686274
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 56,
+        "false_positives": 20,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.7368421052631579,
+        "false_positives_per_volume": 0.3125,
+        "voxel_dice": 0.7197869991557894
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 5,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7368421052631579,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.7255918827508455
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 15,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.4827586206896552,
+          "false_positives_per_volume": 0.9375,
+          "voxel_dice": 0.744345442083619
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7218445167011528
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6760299625468165
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 11,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8333333333333334,
+        "false_positives_per_volume": 0.171875,
+        "voxel_dice": 0.7218201968837603
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7292091547699977
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 10,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.5833333333333334,
+          "false_positives_per_volume": 0.625,
+          "voxel_dice": 0.7498273878020714
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7218445167011528
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6735459662288931
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 9,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.859375,
+        "false_positives_per_volume": 0.140625,
+        "voxel_dice": 0.7229041525202403
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7292091547699977
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 8,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6363636363636364,
+          "false_positives_per_volume": 0.5,
+          "voxel_dice": 0.7538176770013882
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7218445167011528
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6735459662288931
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 5,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9166666666666666,
+        "false_positives_per_volume": 0.078125,
+        "voxel_dice": 0.7256045612425454
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7292091547699977
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 4,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7777777777777778,
+          "false_positives_per_volume": 0.25,
+          "voxel_dice": 0.7638921453692848
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7218445167011528
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6735459662288931
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 3,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9473684210526315,
+        "false_positives_per_volume": 0.046875,
+        "voxel_dice": 0.7266149190895935
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7292091547699977
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7707594038325053
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.718192627824019
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6735459662288931
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 0,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7289336069371815
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.732862673650649
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7761194029850746
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.718192627824019
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6735459662288931
+        }
+      }
+    },
+    {
+      "threshold": 0.28,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 56,
+        "false_positives": 16,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.7777777777777778,
+        "false_positives_per_volume": 0.25,
+        "voxel_dice": 0.7252747252747253
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 4,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7777777777777778,
+          "false_positives_per_volume": 0.25,
+          "voxel_dice": 0.7299839412709337
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 12,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.5384615384615384,
+          "false_positives_per_volume": 0.75,
+          "voxel_dice": 0.752803738317757
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7269993986770896
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.679401464501751
+        }
+      }
+    },
+    {
+      "threshold": 0.28,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 10,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8461538461538461,
+        "false_positives_per_volume": 0.15625,
+        "voxel_dice": 0.7266330323951142
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7325046040515654
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 9,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6086956521739131,
+          "false_positives_per_volume": 0.5625,
+          "voxel_dice": 0.7566932832315642
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7269993986770896
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6772959183673469
+        }
+      }
+    },
+    {
+      "threshold": 0.28,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 8,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.873015873015873,
+        "false_positives_per_volume": 0.125,
+        "voxel_dice": 0.7277441659464131
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7325046040515654
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 7,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6666666666666666,
+          "false_positives_per_volume": 0.4375,
+          "voxel_dice": 0.7608028335301062
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7269993986770896
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6772959183673469
+        }
+      }
+    },
+    {
+      "threshold": 0.28,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 4,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9322033898305084,
+        "false_positives_per_volume": 0.0625,
+        "voxel_dice": 0.7307076101468625
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7325046040515654
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.8235294117647058,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.7719214183037854
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7269993986770896
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6772959183673469
+        }
+      }
+    },
+    {
+      "threshold": 0.28,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 3,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9473684210526315,
+        "false_positives_per_volume": 0.046875,
+        "voxel_dice": 0.7308258599919689
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7325046040515654
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7756379393355801
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7230955259975816
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6772959183673469
+        }
+      }
+    },
+    {
+      "threshold": 0.28,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 0,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7331133409657216
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7362332253586302
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7807984325251041
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7230955259975816
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6772959183673469
+        }
+      }
+    },
+    {
+      "threshold": 0.36,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 56,
+        "false_positives": 13,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.8115942028985508,
+        "false_positives_per_volume": 0.203125,
+        "voxel_dice": 0.7318582285291546
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.73512252042007
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 11,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.56,
+          "false_positives_per_volume": 0.6875,
+          "voxel_dice": 0.7623126338329764
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7350427350427351
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6827697262479872
+        }
+      }
+    },
+    {
+      "threshold": 0.36,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 10,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8461538461538461,
+        "false_positives_per_volume": 0.15625,
+        "voxel_dice": 0.7324171382376717
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.735981308411215
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 9,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6086956521739131,
+          "false_positives_per_volume": 0.5625,
+          "voxel_dice": 0.7650429799426934
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7350427350427351
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6806451612903226
+        }
+      }
+    },
+    {
+      "threshold": 0.36,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 7,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8870967741935484,
+        "false_positives_per_volume": 0.109375,
+        "voxel_dice": 0.7341481531501114
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.735981308411215
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 6,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7,
+          "false_positives_per_volume": 0.375,
+          "voxel_dice": 0.7714904888032748
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7350427350427351
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6806451612903226
+        }
+      }
+    },
+    {
+      "threshold": 0.36,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 4,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9310344827586207,
+        "false_positives_per_volume": 0.0625,
+        "voxel_dice": 0.7353718896196352
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.735981308411215
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.8235294117647058,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.7797517644195668
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7306748466257669
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6806451612903226
+        }
+      }
+    },
+    {
+      "threshold": 0.36,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 2,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9642857142857143,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7372714295425192
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7392630837831495
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7833740831295843
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7306748466257669
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6806451612903226
+        }
+      }
+    },
+    {
+      "threshold": 0.36,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 0,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7383732841630813
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7392630837831495
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7881650919940328
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7306748466257669
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6806451612903226
+        }
+      }
+    },
+    {
+      "threshold": 0.44,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 56,
+        "false_positives": 12,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.8235294117647058,
+        "false_positives_per_volume": 0.1875,
+        "voxel_dice": 0.7381997804610319
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7412353923205343
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 10,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.5833333333333334,
+          "false_positives_per_volume": 0.625,
+          "voxel_dice": 0.7700898276280651
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7401182695300342
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6889544411668306
+        }
+      }
+    },
+    {
+      "threshold": 0.44,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 8,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.873015873015873,
+        "false_positives_per_volume": 0.125,
+        "voxel_dice": 0.7391872378463866
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7421203438395415
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 7,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6666666666666666,
+          "false_positives_per_volume": 0.4375,
+          "voxel_dice": 0.7744140625
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7401182695300342
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6868023637557452
+        }
+      }
+    },
+    {
+      "threshold": 0.44,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 6,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9016393442622951,
+        "false_positives_per_volume": 0.09375,
+        "voxel_dice": 0.740358126721763
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7421203438395415
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 5,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7368421052631579,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.778787134790081
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7401182695300342
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6868023637557452
+        }
+      }
+    },
+    {
+      "threshold": 0.44,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 4,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9310344827586207,
+        "false_positives_per_volume": 0.0625,
+        "voxel_dice": 0.7408481834507529
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7421203438395415
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.8235294117647058,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.7839841819080573
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7360850531582239
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6868023637557452
+        }
+      }
+    },
+    {
+      "threshold": 0.44,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 1,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9818181818181818,
+        "false_positives_per_volume": 0.015625,
+        "voxel_dice": 0.7437764371402815
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7451450491488851
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7918122815776335
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7360850531582239
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6868023637557452
+        }
+      }
+    },
+    {
+      "threshold": 0.44,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 0,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7438269458162342
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7451450491488851
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7925290257445734
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7360850531582239
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6868023637557452
+        }
+      }
+    },
+    {
+      "threshold": 0.52,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 8,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.873015873015873,
+        "false_positives_per_volume": 0.125,
+        "voxel_dice": 0.7504998571836619
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7556221889055472
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 7,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6666666666666666,
+          "false_positives_per_volume": 0.4375,
+          "voxel_dice": 0.7836198179979778
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7518506598004506
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6975161619598503
+        }
+      }
+    },
+    {
+      "threshold": 0.52,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 7,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8870967741935484,
+        "false_positives_per_volume": 0.109375,
+        "voxel_dice": 0.7508751875401872
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7556221889055472
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 6,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7,
+          "false_positives_per_volume": 0.375,
+          "voxel_dice": 0.785008863003292
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7518506598004506
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6975161619598503
+        }
+      }
+    },
+    {
+      "threshold": 0.52,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 5,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9166666666666666,
+        "false_positives_per_volume": 0.078125,
+        "voxel_dice": 0.7521648894296142
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7556221889055472
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 4,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7777777777777778,
+          "false_positives_per_volume": 0.25,
+          "voxel_dice": 0.7898089171974523
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7518506598004506
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6975161619598503
+        }
+      }
+    },
+    {
+      "threshold": 0.52,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 2,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 0.9636363636363636,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.752247393024092
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7580847330157934
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7912483912483913
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7477360931435963
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6975161619598503
+        }
+      }
+    },
+    {
+      "threshold": 0.52,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 1,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 0.9814814814814815,
+        "false_positives_per_volume": 0.015625,
+        "voxel_dice": 0.7533309326611451
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7580847330157934
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7953428201811126
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7477360931435963
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6975161619598503
+        }
+      }
+    },
+    {
+      "threshold": 0.52,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7534325769619887
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7539082198688856
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.8003124186409789
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7477360931435963
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6975161619598503
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 8,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.873015873015873,
+        "false_positives_per_volume": 0.125,
+        "voxel_dice": 0.7518423932871214
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7580398162327718
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 7,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.6666666666666666,
+          "false_positives_per_volume": 0.4375,
+          "voxel_dice": 0.783419689119171
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7554240631163708
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6974003466204506
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 6,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9016393442622951,
+        "false_positives_per_volume": 0.09375,
+        "voxel_dice": 0.7526661796932067
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7580398162327718
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 5,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7368421052631579,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.7864759427828348
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7554240631163708
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6974003466204506
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 3,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9482758620689655,
+        "false_positives_per_volume": 0.046875,
+        "voxel_dice": 0.7545401288810779
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7580398162327718
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7934925216478614
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7554240631163708
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6974003466204506
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 53,
+        "false_positives": 2,
+        "lesion_recall": 0.9464285714285714,
+        "lesion_precision": 0.9636363636363636,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.753195240193918
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7605633802816901
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.789570713721359
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7512388503468781
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6974003466204506
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7541685111406227
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7558528428093646
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7984021304926764
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7512388503468781
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6974003466204506
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7541685111406227
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7558528428093646
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7984021304926764
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7512388503468781
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6974003466204506
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 7,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8870967741935484,
+        "false_positives_per_volume": 0.109375,
+        "voxel_dice": 0.753765846383296
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7566865749156063
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 6,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7,
+          "false_positives_per_volume": 0.375,
+          "voxel_dice": 0.7871720116618076
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.759825327510917
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6984692061231755
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 6,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9016393442622951,
+        "false_positives_per_volume": 0.09375,
+        "voxel_dice": 0.7542157886882555
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7566865749156063
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 5,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7368421052631579,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.7888446215139442
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.759825327510917
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6984692061231755
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 2,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9649122807017544,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7565301998353416
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7588541666666667
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7951807228915663
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.759825327510917
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6984692061231755
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 2,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.9629629629629629,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7530224525043178
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.75418410041841
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7909725953788286
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7555705604321404
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6984692061231755
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7552911049182798
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.75418410041841
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.799565453557849
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7555705604321404
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6984692061231755
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7552911049182798
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.75418410041841
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.799565453557849
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7555705604321404
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6984692061231755
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 7,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8870967741935484,
+        "false_positives_per_volume": 0.109375,
+        "voxel_dice": 0.7513509399497679
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7548967707781895
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 6,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7,
+          "false_positives_per_volume": 0.375,
+          "voxel_dice": 0.7843454790823212
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7551581843191196
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6979621542940321
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 3,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9482758620689655,
+        "false_positives_per_volume": 0.046875,
+        "voxel_dice": 0.7531853208209354
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7564986737400531
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.8235294117647058,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.7894593860364032
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7551581843191196
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6979621542940321
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 2,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9642857142857143,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7526553067930006
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7564986737400531
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7877629063097514
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7551581843191196
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6979621542940321
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 2,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.9629629629629629,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7503446163271558
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.751863684771033
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7877629063097514
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7507777393708953
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6979621542940321
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7526501766784452
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.751863684771033
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7964650648991991
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7507777393708953
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6979621542940321
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7526501766784452
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.751863684771033
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7964650648991991
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7507777393708953
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6979621542940321
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 7,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.8870967741935484,
+        "false_positives_per_volume": 0.109375,
+        "voxel_dice": 0.7472424313541423
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7494541484716157
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 6,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7,
+          "false_positives_per_volume": 0.375,
+          "voxel_dice": 0.7795385043091465
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7544910179640718
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6932538203503541
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 2,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9649122807017544,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7490589711417817
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7504782727521181
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7852142257070849
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7544910179640718
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6932538203503541
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 2,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9642857142857143,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.748175468884878
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7504782727521181
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7821448624368332
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7544910179640718
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6932538203503541
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 1,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.9811320754716981,
+        "false_positives_per_volume": 0.015625,
+        "voxel_dice": 0.7467905804520752
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.745679012345679
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7858956276445698
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.75
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6932538203503541
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7480277690123067
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.745679012345679
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7905788876276958
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.75
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6932538203503541
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 50,
+        "false_positives": 0,
+        "lesion_recall": 0.8928571428571429,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7450887198986058
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.745679012345679
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7905788876276958
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.75
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 11,
+          "false_positives": 0,
+          "lesion_recall": 0.7857142857142857,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.678069175218548
+        }
+      }
+    },
+    {
+      "threshold": 0.96,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 4,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9322033898305084,
+        "false_positives_per_volume": 0.0625,
+        "voxel_dice": 0.7379895034315704
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7356840620592383
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 4,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7777777777777778,
+          "false_positives_per_volume": 0.25,
+          "voxel_dice": 0.7719701321079839
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7485507246376811
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6843725943033102
+        }
+      }
+    },
+    {
+      "threshold": 0.96,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 2,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9642857142857143,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7378295325893579
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7356840620592383
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.771585330638175
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7485507246376811
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6843725943033102
+        }
+      }
+    },
+    {
+      "threshold": 0.96,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 2,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.9629629629629629,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.7355967911838587
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7313897537503538
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.771585330638175
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7440844557699309
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6843725943033102
+        }
+      }
+    },
+    {
+      "threshold": 0.96,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 1,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.9811320754716981,
+        "false_positives_per_volume": 0.015625,
+        "voxel_dice": 0.7364322219518131
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7313897537503538
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7747173093650334
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7440844557699309
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6843725943033102
+        }
+      }
+    },
+    {
+      "threshold": 0.96,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7375690607734806
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7313897537503538
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7790087463556852
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7440844557699309
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6843725943033102
+        }
+      }
+    },
+    {
+      "threshold": 0.96,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 50,
+        "false_positives": 0,
+        "lesion_recall": 0.8928571428571429,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7343176441797863
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7313897537503538
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7790087463556852
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7440844557699309
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 11,
+          "false_positives": 0,
+          "lesion_recall": 0.7857142857142857,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6677128285602197
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 55,
+        "false_positives": 5,
+        "lesion_recall": 0.9821428571428571,
+        "lesion_precision": 0.9166666666666666,
+        "false_positives_per_volume": 0.078125,
+        "voxel_dice": 0.7170640960595298
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7077195050088392
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 4,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7777777777777778,
+          "false_positives_per_volume": 0.25,
+          "voxel_dice": 0.7525648762824382
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7291350531107739
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.669621273166801
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 54,
+        "false_positives": 4,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.9310344827586207,
+        "false_positives_per_volume": 0.0625,
+        "voxel_dice": 0.7167160389335591
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7077195050088392
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 3,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8125,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.7514380865879503
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 1,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.9333333333333333,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7291350531107739
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.669621273166801
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 3,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.9454545454545454,
+        "false_positives_per_volume": 0.046875,
+        "voxel_dice": 0.7153408608540623
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7035175879396985
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7544072948328268
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.7248475609756098
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.669621273166801
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 0,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7179618268575324
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7035175879396985
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7608828939301042
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7290149482560367
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.669621273166801
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 51,
+        "false_positives": 0,
+        "lesion_recall": 0.9107142857142857,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.7162854216456128
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7035175879396985
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7608828939301042
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7290149482560367
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 0,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.661251015434606
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 47,
+        "false_positives": 0,
+        "lesion_recall": 0.8392857142857143,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.709777280935592
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7035175879396985
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 0,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7516985793699815
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 0,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7225656877897991
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 10,
+          "false_positives": 0,
+          "lesion_recall": 0.7142857142857143,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6487603305785123
+        }
+      }
+    },
+    {
+      "threshold": 0.9999,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 52,
+        "false_positives": 12,
+        "lesion_recall": 0.9285714285714286,
+        "lesion_precision": 0.8125,
+        "false_positives_per_volume": 0.1875,
+        "voxel_dice": 0.5691428571428572
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 3,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8125,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.5465116279069767
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 5,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.7222222222222222,
+          "false_positives_per_volume": 0.3125,
+          "voxel_dice": 0.5896296296296296
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 3,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8125,
+          "false_positives_per_volume": 0.1875,
+          "voxel_dice": 0.5859338612016768
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5547877591312932
+        }
+      }
+    },
+    {
+      "threshold": 0.9999,
+      "min_volume_mm3": 0.35,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 51,
+        "false_positives": 7,
+        "lesion_recall": 0.9107142857142857,
+        "lesion_precision": 0.8793103448275862,
+        "false_positives_per_volume": 0.109375,
+        "voxel_dice": 0.570534223706177
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.5479052823315118
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 2,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 0.8571428571428571,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.5916230366492147
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 2,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.8666666666666667,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.5881252921926133
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5547877591312932
+        }
+      }
+    },
+    {
+      "threshold": 0.9999,
+      "min_volume_mm3": 0.5,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 48,
+        "false_positives": 3,
+        "lesion_recall": 0.8571428571428571,
+        "lesion_precision": 0.9411764705882353,
+        "false_positives_per_volume": 0.046875,
+        "voxel_dice": 0.5686026936026936
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5505124450951684
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 1,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 0.9230769230769231,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5933983495873969
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 0,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5947990543735224
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 10,
+          "false_positives": 1,
+          "lesion_recall": 0.7142857142857143,
+          "lesion_precision": 0.9090909090909091,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5323957810145655
+        }
+      }
+    },
+    {
+      "threshold": 0.9999,
+      "min_volume_mm3": 0.65,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 46,
+        "false_positives": 2,
+        "lesion_recall": 0.8214285714285714,
+        "lesion_precision": 0.9583333333333334,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.5655434667793388
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 13,
+          "false_positives": 1,
+          "lesion_recall": 0.9285714285714286,
+          "lesion_precision": 0.9285714285714286,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5505124450951684
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 11,
+          "false_positives": 0,
+          "lesion_recall": 0.7857142857142857,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5886363636363636
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 0,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5874524714828897
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 10,
+          "false_positives": 1,
+          "lesion_recall": 0.7142857142857143,
+          "lesion_precision": 0.9090909090909091,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5323957810145655
+        }
+      }
+    },
+    {
+      "threshold": 0.9999,
+      "min_volume_mm3": 0.8,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 41,
+        "false_positives": 2,
+        "lesion_recall": 0.7321428571428571,
+        "lesion_precision": 0.9534883720930233,
+        "false_positives_per_volume": 0.03125,
+        "voxel_dice": 0.5537674517744857
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 12,
+          "false_positives": 1,
+          "lesion_recall": 0.8571428571428571,
+          "lesion_precision": 0.9230769230769231,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5419734904270986
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 10,
+          "false_positives": 0,
+          "lesion_recall": 0.7142857142857143,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5767761650114591
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 11,
+          "false_positives": 0,
+          "lesion_recall": 0.7857142857142857,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5779904306220096
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 8,
+          "false_positives": 1,
+          "lesion_recall": 0.5714285714285714,
+          "lesion_precision": 0.8888888888888888,
+          "false_positives_per_volume": 0.0625,
+          "voxel_dice": 0.5135273098519653
+        }
+      }
+    },
+    {
+      "threshold": 0.9999,
+      "min_volume_mm3": 1.0,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 40,
+        "false_positives": 0,
+        "lesion_recall": 0.7142857142857143,
+        "lesion_precision": 1.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.5524280189084658
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 11,
+          "false_positives": 0,
+          "lesion_recall": 0.7857142857142857,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5326821938392187
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 10,
+          "false_positives": 0,
+          "lesion_recall": 0.7142857142857143,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5767761650114591
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 11,
+          "false_positives": 0,
+          "lesion_recall": 0.7857142857142857,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5779904306220096
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 8,
+          "false_positives": 0,
+          "lesion_recall": 0.5714285714285714,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.5190918472652218
+        }
+      }
+    }
+  ],
+  "operating_points": {
+    "unet": {
+      "threshold": 0.44,
+      "min_volume_mm3": 0.2,
+      "overall": {
+        "volumes": 64,
+        "healthy_volumes": 16,
+        "lesions": 56,
+        "matched": 56,
+        "false_positives": 12,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.8235294117647058,
+        "false_positives_per_volume": 0.1875,
+        "voxel_dice": 0.7381997804610319
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 2,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7412353923205343
+        },
+        "image-artifact-shift": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 10,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.5833333333333334,
+          "false_positives_per_volume": 0.625,
+          "voxel_dice": 0.7700898276280651
+        },
+        "fbp-reference": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7401182695300342
+        },
+        "fbp-low-dose": {
+          "volumes": 16,
+          "healthy_volumes": 4,
+          "lesions": 14,
+          "matched": 14,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.6889544411668306
+        }
+      }
+    },
+    "legacy-unet": {
+      "threshold": 0.42,
+      "min_volume_mm3": 0.5,
+      "volumes": 32,
+      "healthy_volumes": 8,
+      "lesions": 28,
+      "matched": 27,
+      "false_positives": 3,
+      "lesion_recall": 0.9642857142857143,
+      "lesion_precision": 0.9,
+      "false_positives_per_volume": 0.09375,
+      "voxel_dice": 0.8706343549536707
+    }
+  },
+  "metrology_intervals": {
+    "image": {
+      "diameter": {
+        "calibration_n": 32,
+        "half_width_mm": 0.023103441772461153
+      },
+      "shell": {
+        "calibration_n": 32,
+        "half_width_mm": 0.03382017883300792
+      }
+    },
+    "fbp": {
+      "diameter": {
+        "calibration_n": 32,
+        "half_width_mm": 0.042177782287597054
+      },
+      "shell": {
+        "calibration_n": 32,
+        "half_width_mm": 0.028524897842407193
+      }
+    }
+  },
+  "validation_fp_budgets": {
+    "overall_per_volume": 0.8,
+    "per_regime_per_volume": 1.25
+  }
+}

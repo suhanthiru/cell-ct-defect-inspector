@@ -1,10 +1,10 @@
-# Resume evidence for Cell Qualification
+# Cell Qualification project evidence
 
-Use the project as a two-bullet entry replacing the general Excavation World Model project on the Cell Computer Vision variant. Keep the LiDAR calibration example if space permits. Link to this repository and call the project AI-assisted. Its results are independently reproducible. This delivery establishes what the repository does. It does not establish who personally implemented each part.
+The following lines describe the AI-assisted portfolio project. Link to the repository and retain the distinction between synthetic detection and public-scan metrology.
 
-- Evaluated a 2.5D PyTorch U-Net and classical detector on 96 held-out synthetic cell CT volumes. The U-Net matched 80 of 84 defects at 1.67 false positives per volume.
-- Tested a FastAPI scan-review tool with orthogonal overlays and a quality gate. Outer diameter and shell thickness measured 0.017 mm and 0.018 mm MAE on 96 quality-passing synthetic scans.
+- A mixed-acquisition 2.5D PyTorch U-Net detected 84 of 84 labeled defects on 96 new synthetic CT holdout volumes, up from 81, while cutting false positives 22.3% versus the frozen first model.
+- A 360-ray barrel metrology check measured 14 of 20 slices from one public cylindrical-cell XCT specimen and held six for review. Median wall thickness was 0.269 mm.
 
-Use action verbs such as “evaluated” and “tested” after personally doing that work. Reproduce the benchmark from the supplied checkpoint on a regenerated dataset, inspect the missed layer offset in `test-artifact-shift-021` and trace the one-to-one matching. For an independently authored contribution, extend the shell metrology validation or change and test an inspection rule using development data, then document your own result. Use a fresh validation plan before optimizing against the already opened holdout.
+The [projection report](projection-results.md) records matched scans, fixed operating points, subgroup trade-offs and shape overlap. The [public XCT report](evidence/public-xct/) records the cited source, fixed slice selection and threshold sensitivity. Source images have no reference wall-thickness measurements or defect labels.
 
-The posted Cell Qualification role values scan analysis, model deployment and metrology. The evidence here is strong for an undergraduate project, with limitations around industrial data and acquisition robustness. The conservative hiring screen is **86/100 if the applicant reproduces and can explain the evidence**, given 32/35 for direct match, 22/25 for implementation depth, 17/20 for validation, 6/10 for demonstrable ownership and 9/10 for eligibility and clarity. Ownership is unverified for the applicant today. This is an independent screen estimate, not a Tesla decision.
+To reproduce the detection comparison, regenerate the paired holdout from the frozen configuration. To check the real-scan measurement path, run the public XCT command and inspect a held slice and a measured slice. Absolute ownership claims should reflect work the contributor performed.

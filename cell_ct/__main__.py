@@ -24,6 +24,16 @@ def main() -> None:
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--host", default="127.0.0.1")
     serve.add_argument("--threads", type=int, default=2)
+    acquire = commands.add_parser("projection-development")
+    acquire.add_argument("--data", type=Path, default=Path("data/projection-development"))
+    lock = commands.add_parser("projection-freeze")
+    lock.add_argument("--development", type=Path, default=Path("data/projection-development"))
+    test = commands.add_parser("projection-evaluate")
+    test.add_argument("--test", type=Path, default=Path("data/projection-test"))
+    for stage in (lock, test):
+        stage.add_argument("--run", type=Path, default=Path("runs/projection"))
+        stage.add_argument("--legacy", type=Path, default=Path("evidence/study"))
+        stage.add_argument("--threads", type=int, default=2)
     args = parser.parse_args()
     if args.command == "generate":
         from .phantoms import save_dataset
@@ -44,6 +54,19 @@ def main() -> None:
         from .server import create_app
 
         uvicorn.run(create_app(args.run, args.threads), host=args.host, port=args.port)
+    elif args.command == "projection-development":
+        from .projection_protocol import save_projection_data
+
+        manifest = save_projection_data(args.data, "development")
+        print(f"Wrote {len(manifest['cases'])} development cases to {args.data}")
+    elif args.command == "projection-freeze":
+        from .qualification import freeze
+
+        freeze(args.development, args.run, args.legacy, args.threads)
+    elif args.command == "projection-evaluate":
+        from .qualification import evaluate
+
+        evaluate(args.test, args.run, args.legacy, args.threads)
 
 
 if __name__ == "__main__":

@@ -19,6 +19,9 @@ from PIL import Image
 from .inspection import classical_scores, component_report, dimensions, quality_gate, segment, validate_image
 from .learning import configure, learned_scores, load_model
 from .phantoms import DEMO_CASES, Scan, render
+from .projection_ct import render_projection
+from .projection_protocol import DEMO_PROJECTIONS
+from .qualification import qualified_scores
 
 STATIC = Path(__file__).parent / "static"
 AXES = {"axial": 0, "coronal": 1, "sagittal": 2}
@@ -28,7 +31,8 @@ METHODS = {
     "classical-recall": "Classical baseline at maximum validation recall",
 }
 FIXTURE_NAMES = {"defective": "Defect indications", "healthy": "Healthy reference",
-                 "poor": "Poor acquisition"}
+                 "poor": "Poor acquisition", "projection": "FBP projection fixture",
+                 "projection-poor": "FBP low-dose acquisition hold"}
 UPLOAD_LIMIT = 16 * 1024 * 1024
 
 
@@ -88,11 +92,19 @@ def slice_png(scan: Scan, prediction: np.ndarray, axis: int, index: int, layer: 
     return output.getvalue()
 
 
-def create_app(run: Path, threads: int = 2) -> FastAPI:
+def create_app(run: Path, threads: int = 2, legacy_run: Path = Path("evidence/study")) -> FastAPI:
     configure(seed=0, threads=threads)
     model = load_model(run / "model.pt")
-    settings = json.loads((run / "calibration.json").read_text())["operating_points"]
+    calibration = json.loads((run / "calibration.json").read_text())
+    settings = calibration["operating_points"]
     fixtures = {key: render(spec) for key, spec in DEMO_CASES.items()}
+    is_projection_study = "legacy-unet" in settings
+    methods = METHODS
+    original = None
+    if is_projection_study:
+        fixtures = {**{key: render_projection(spec) for key, spec in DEMO_PROJECTIONS.items()}, **fixtures}
+        original = load_model(legacy_run / "model.pt")
+        methods = {"unet": "Mixed-acquisition U-Net", "legacy-unet": "Frozen first-release U-Net"}
     uploaded: OrderedDict[str, Scan] = OrderedDict()
     results: OrderedDict[tuple[str, str], tuple[dict, np.ndarray]] = OrderedDict()
     lock = threading.RLock()
@@ -106,7 +118,7 @@ def create_app(run: Path, threads: int = 2) -> FastAPI:
         return scan
 
     def inspect(key: str, method: str) -> tuple[dict, np.ndarray]:
-        if method not in METHODS:
+        if method not in methods:
             raise HTTPException(status_code=404, detail="Unknown detector")
         with lock:
             scan = get_case(key)
@@ -118,7 +130,11 @@ def create_app(run: Path, threads: int = 2) -> FastAPI:
             setting = settings[method]
             if quality["status"] == "pass":
                 if method == "unet":
-                    scores = learned_scores(model, scan.image, scan.spacing)
+                    scores = qualified_scores(model, scan) if is_projection_study else (
+                        learned_scores(model, scan.image, scan.spacing)
+                    )
+                elif method == "legacy-unet" and original is not None:
+                    scores = learned_scores(original, scan.image, scan.spacing)
                 else:
                     scores = classical_scores(scan.image, scan.spacing)
                 prediction = segment(scores, scan.spacing, setting["threshold"], setting["min_volume_mm3"])
@@ -130,6 +146,10 @@ def create_app(run: Path, threads: int = 2) -> FastAPI:
             default = max(components, key=lambda item: item["voxel_count"])["slice"] if components else (
                 scan.image.shape[0] // 2
             )
+            acquisition = scan.truth.get("artifact", {"model": "imported fixture"})
+            domain = "fbp" if acquisition["model"] == "beer-lambert-poisson-parallel-beam-fbp" else "image"
+            intervals = (calibration.get("metrology_intervals", {}).get(domain)
+                         if measured and scan.truth else None)
             overview = {
                 "name": FIXTURE_NAMES.get(key, "Imported fixture"),
                 "shape": list(scan.image.shape),
@@ -143,7 +163,9 @@ def create_app(run: Path, threads: int = 2) -> FastAPI:
                 "indications": components,
                 "truth_available": bool(scan.truth),
                 "truth_count": len(scan.truth.get("lesions", [])) if scan.truth else None,
-                "method": METHODS[method],
+                "method": methods[method],
+                "acquisition": acquisition,
+                "metrology_calibration_intervals": intervals,
                 "threshold": setting["threshold"],
                 "min_volume_mm3": setting["min_volume_mm3"],
                 "default_slice": default,
@@ -159,7 +181,11 @@ def create_app(run: Path, threads: int = 2) -> FastAPI:
 
     @app.get("/api/fixtures")
     def fixture_index() -> list[dict]:
-        return [{"id": key, "name": name} for key, name in FIXTURE_NAMES.items()]
+        return [{"id": key, "name": FIXTURE_NAMES[key]} for key in fixtures]
+
+    @app.get("/api/methods")
+    def method_index() -> list[dict]:
+        return [{"id": key, "name": name} for key, name in methods.items()]
 
     @app.get("/api/cases/{case}/overview")
     def overview(case: str, method: str = "unet") -> dict:

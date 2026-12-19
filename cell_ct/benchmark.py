@@ -134,6 +134,8 @@ def _json(path: Path, record: dict) -> None:
 
 def evaluate(path: Path, run: Path, threads: int) -> dict:
     manifest = load_manifest(path)
+    if manifest["schema"] != 1:
+        raise ValueError("Use projection-evaluate for the locked projection study")
     checkpoint = run / "model.pt"
     training = json.loads((run / "training.json").read_text())
     if (training["dataset_seed"], training["profile"]) != (manifest["seed"], manifest["profile"]):
@@ -248,7 +250,7 @@ def evaluate(path: Path, run: Path, threads: int) -> dict:
     fields = ("method", "id", "regime", "truth_count", "predicted_count", "tp", "fp",
               "intersection", "voxel_denominator", "elapsed_ms")
     with (run / "per-volume.csv").open("w", newline="") as output:
-        writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
+        writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(detail)
     np.savez_compressed(run / "prediction-masks.npz", **predictions)

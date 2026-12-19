@@ -87,6 +87,7 @@ def acquisition(
     """Image-space blur, ring, radial streak and noise. No projection or reconstruction."""
     options = {
         "routine": ((0.30, 0.58), (0.020, 0.047), (0.008, 0.020), (0.0, 0.012)),
+        "mixed": ((0.45, 0.76), (0.029, 0.055), (0.012, 0.032), (0.012, 0.038)),
         "stress": ((0.62, 0.90), (0.044, 0.067), (0.020, 0.044), (0.022, 0.052)),
         "poor": ((1.25, 1.65), (0.140, 0.175), (0.04, 0.07), (0.04, 0.09)),
     }
@@ -109,8 +110,8 @@ def acquisition(
     }
 
 
-def render(phantom: Phantom) -> Scan:
-    rng = np.random.default_rng(phantom.seed)
+def material_volume(phantom: Phantom, rng: np.random.Generator) -> Scan:
+    """Generate geometry independently of how rays or reconstructed pixels are sampled."""
     spacing = tuple(round(float(rng.uniform(lo, hi)), 4)
                     for lo, hi in ((0.47, 0.64), (0.253, 0.293), (0.255, 0.292)))
     z, y, x = coordinates(SHAPE, spacing)
@@ -166,13 +167,18 @@ def render(phantom: Phantom) -> Scan:
             "analytic_equivalent_diameter_mm": round(2 * float(np.prod(axes) ** (1 / 3)), 5),
             "voxel_count": int(lesion.sum()),
         })
-    image, artifact = acquisition(materials, phantom.artifact, rng)
-    return Scan(image, labels, spacing, {
+    return Scan(materials, labels, spacing, {
         "outer_equivalent_diameter_mm": round(float(2 * radius), 5),
         "nominal_shell_thickness_mm": round(float(wall), 5),
-        "artifact": artifact,
         "lesions": lesions,
     })
+
+
+def render(phantom: Phantom) -> Scan:
+    rng = np.random.default_rng(phantom.seed)
+    clean = material_volume(phantom, rng)
+    image, artifact = acquisition(clean.image, phantom.artifact, rng)
+    return Scan(image, clean.labels, clean.spacing, {**clean.truth, "artifact": artifact})
 
 
 def save_dataset(path: Path, profile: str, seed: int) -> dict:
@@ -184,7 +190,9 @@ def save_dataset(path: Path, profile: str, seed: int) -> dict:
         if any(lesion["voxel_count"] == 0 for lesion in scan.truth["lesions"]):
             raise RuntimeError(f"No sampled voxels for lesion in {phantom.id}")
         np.savez_compressed(path / f"{phantom.id}.npz", image=scan.image, labels=scan.labels)
-        cases.append({**asdict(phantom), "spacing_zyx_mm": list(scan.spacing), "truth": scan.truth})
+        legacy_keys = ("outer_equivalent_diameter_mm", "nominal_shell_thickness_mm", "artifact", "lesions")
+        cases.append({**asdict(phantom), "spacing_zyx_mm": list(scan.spacing),
+                      "truth": {key: scan.truth[key] for key in legacy_keys}})
     manifest = {"schema": SCHEMA, "profile": profile, "seed": seed, "shape_zyx": SHAPE, "cases": cases}
     (path / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     return manifest
@@ -192,10 +200,16 @@ def save_dataset(path: Path, profile: str, seed: int) -> dict:
 
 def load_manifest(path: Path) -> dict:
     manifest = json.loads((path / "manifest.json").read_text())
-    if manifest["schema"] != SCHEMA:
+    cases = [Phantom(**{key: case[key] for key in Phantom.__dataclass_fields__})
+             for case in manifest["cases"]]
+    if manifest["schema"] == SCHEMA:
+        verify_plan(cases)
+    elif manifest["schema"] == 2:
+        from .projection_protocol import verify_projection_manifest
+
+        verify_projection_manifest(cases, manifest["stage"], manifest["seed"])
+    else:
         raise ValueError(f"Unsupported manifest schema {manifest['schema']}")
-    verify_plan([Phantom(**{key: case[key] for key in Phantom.__dataclass_fields__})
-                 for case in manifest["cases"]])
     return manifest
 
 

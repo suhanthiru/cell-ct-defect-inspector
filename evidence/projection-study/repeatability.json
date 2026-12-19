@@ -1,0 +1,482 @@
+[
+  {
+    "id": "p2-test-fbp-reference-000",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 12.032939910888672,
+      "radial_shell_thickness_mm": 1.0343372821807861,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 12.033064842224121,
+      "radial_shell_thickness_mm": 1.0342133045196533,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.00012493133544921875,
+      "shell": -0.0001239776611328125
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-001",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.932112693786621,
+      "radial_shell_thickness_mm": 0.8281335830688477,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.931571960449219,
+      "radial_shell_thickness_mm": 0.8280324935913086,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0005407333374023438,
+      "shell": -0.0001010894775390625
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-002",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.388457298278809,
+      "radial_shell_thickness_mm": 0.8684272766113281,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.387932777404785,
+      "radial_shell_thickness_mm": 0.8720552921295166,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0005245208740234375,
+      "shell": 0.0036280155181884766
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-003",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.52794361114502,
+      "radial_shell_thickness_mm": 0.9920060634613037,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.527310371398926,
+      "radial_shell_thickness_mm": 0.9905126094818115,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.00063323974609375,
+      "shell": -0.0014934539794921875
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-004",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 12.009239196777344,
+      "radial_shell_thickness_mm": 0.8403911590576172,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 12.010062217712402,
+      "radial_shell_thickness_mm": 0.8399016857147217,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0008230209350585938,
+      "shell": -0.0004894733428955078
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-005",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.544817924499512,
+      "radial_shell_thickness_mm": 0.9591732025146484,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.543913841247559,
+      "radial_shell_thickness_mm": 0.9565820693969727,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.000904083251953125,
+      "shell": -0.0025911331176757812
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-006",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 12.162899017333984,
+      "radial_shell_thickness_mm": 0.8136777877807617,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 12.163689613342285,
+      "radial_shell_thickness_mm": 0.8132286071777344,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0007905960083007812,
+      "shell": -0.00044918060302734375
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-007",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.30080795288086,
+      "radial_shell_thickness_mm": 0.9119040966033936,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.301017761230469,
+      "radial_shell_thickness_mm": 0.9139597415924072,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.000209808349609375,
+      "shell": 0.002055644989013672
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-008",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.928234100341797,
+      "radial_shell_thickness_mm": 0.8002758026123047,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.929041862487793,
+      "radial_shell_thickness_mm": 0.8037295341491699,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0008077621459960938,
+      "shell": 0.0034537315368652344
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-009",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.431070327758789,
+      "radial_shell_thickness_mm": 1.0099422931671143,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.430495262145996,
+      "radial_shell_thickness_mm": 1.0137717723846436,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0005750656127929688,
+      "shell": 0.003829479217529297
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-010",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.383338928222656,
+      "radial_shell_thickness_mm": 0.9220597743988037,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.382445335388184,
+      "radial_shell_thickness_mm": 0.9229011535644531,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0008935928344726562,
+      "shell": 0.0008413791656494141
+    }
+  },
+  {
+    "id": "p2-test-fbp-reference-011",
+    "regime": "fbp-reference",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.537100791931152,
+      "radial_shell_thickness_mm": 1.0808756351470947,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.536283493041992,
+      "radial_shell_thickness_mm": 1.0822954177856445,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0008172988891601562,
+      "shell": 0.0014197826385498047
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-000",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.483418464660645,
+      "radial_shell_thickness_mm": 0.8696389198303223,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.482023239135742,
+      "radial_shell_thickness_mm": 0.8629634380340576,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0013952255249023438,
+      "shell": -0.0066754817962646484
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-001",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.958870887756348,
+      "radial_shell_thickness_mm": 0.8337757587432861,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.959120750427246,
+      "radial_shell_thickness_mm": 0.8375623226165771,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0002498626708984375,
+      "shell": 0.0037865638732910156
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-002",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.57819938659668,
+      "radial_shell_thickness_mm": 0.8716733455657959,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.581497192382812,
+      "radial_shell_thickness_mm": 0.8678157329559326,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0032978057861328125,
+      "shell": -0.0038576126098632812
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-003",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.504464149475098,
+      "radial_shell_thickness_mm": 0.7515676021575928,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.502740859985352,
+      "radial_shell_thickness_mm": 0.758988618850708,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0017232894897460938,
+      "shell": 0.007421016693115234
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-004",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.773208618164062,
+      "radial_shell_thickness_mm": 0.9528748989105225,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.778839111328125,
+      "radial_shell_thickness_mm": 0.9626233577728271,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0056304931640625,
+      "shell": 0.009748458862304688
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-005",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 12.134500503540039,
+      "radial_shell_thickness_mm": 0.8853561878204346,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 12.13536262512207,
+      "radial_shell_thickness_mm": 0.8915848731994629,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.00086212158203125,
+      "shell": 0.00622868537902832
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-006",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.392983436584473,
+      "radial_shell_thickness_mm": 0.8188619613647461,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.394989967346191,
+      "radial_shell_thickness_mm": 0.8243329524993896,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.00200653076171875,
+      "shell": 0.005470991134643555
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-007",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.88732624053955,
+      "radial_shell_thickness_mm": 1.039210557937622,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.88852310180664,
+      "radial_shell_thickness_mm": 1.0339550971984863,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0011968612670898438,
+      "shell": -0.005255460739135742
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-008",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.728671073913574,
+      "radial_shell_thickness_mm": 0.8171007633209229,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.726057052612305,
+      "radial_shell_thickness_mm": 0.8130254745483398,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0026140213012695312,
+      "shell": -0.004075288772583008
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-009",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.897555351257324,
+      "radial_shell_thickness_mm": 0.7938954830169678,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.899238586425781,
+      "radial_shell_thickness_mm": 0.7930467128753662,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": 0.0016832351684570312,
+      "shell": -0.0008487701416015625
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-010",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.632598876953125,
+      "radial_shell_thickness_mm": 0.8630342483520508,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.628950119018555,
+      "radial_shell_thickness_mm": 0.8574049472808838,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.0036487579345703125,
+      "shell": -0.005629301071166992
+    }
+  },
+  {
+    "id": "p2-test-fbp-low-dose-011",
+    "regime": "fbp-low-dose",
+    "first": {
+      "outer_equivalent_diameter_mm": 11.503092765808105,
+      "radial_shell_thickness_mm": 0.7668485641479492,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "second": {
+      "outer_equivalent_diameter_mm": 11.497121810913086,
+      "radial_shell_thickness_mm": 0.767080545425415,
+      "valid_rays": 144,
+      "total_rays": 144
+    },
+    "differences_mm": {
+      "diameter": -0.005970954895019531,
+      "shell": 0.0002319812774658203
+    }
+  }
+]

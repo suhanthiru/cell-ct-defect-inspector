@@ -1,0 +1,262 @@
+{
+  "schema": 2,
+  "dataset_seed": 261892,
+  "freeze_sha256": "737901b1f8132273d74ed8a08a3234da6b7c1275e981fe027b281a66f950a500",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "threads": 2,
+  "detectors": {
+    "legacy": {
+      "overall": {
+        "volumes": 96,
+        "healthy_volumes": 24,
+        "lesions": 84,
+        "matched": 81,
+        "false_positives": 94,
+        "lesion_recall": 0.9642857142857143,
+        "lesion_precision": 0.46285714285714286,
+        "false_positives_per_volume": 0.9791666666666666,
+        "voxel_dice": 0.7252894781003524
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 20,
+          "false_positives": 2,
+          "lesion_recall": 0.9523809523809523,
+          "lesion_precision": 0.9090909090909091,
+          "false_positives_per_volume": 0.08333333333333333,
+          "voxel_dice": 0.8788052843193567
+        },
+        "image-artifact-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 20,
+          "false_positives": 89,
+          "lesion_recall": 0.9523809523809523,
+          "lesion_precision": 0.1834862385321101,
+          "false_positives_per_volume": 3.7083333333333335,
+          "voxel_dice": 0.49151792299749225
+        },
+        "fbp-reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 21,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.8840304182509505
+        },
+        "fbp-low-dose": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 20,
+          "false_positives": 3,
+          "lesion_recall": 0.9523809523809523,
+          "lesion_precision": 0.8695652173913043,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.8484304932735426
+        }
+      },
+      "p50_ms": 86.8084835,
+      "p95_ms": 223.669558
+    },
+    "qualified": {
+      "overall": {
+        "volumes": 96,
+        "healthy_volumes": 24,
+        "lesions": 84,
+        "matched": 84,
+        "false_positives": 73,
+        "lesion_recall": 1.0,
+        "lesion_precision": 0.535031847133758,
+        "false_positives_per_volume": 0.7604166666666666,
+        "voxel_dice": 0.676666989257718
+      },
+      "by_regime": {
+        "image-reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 21,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.7103493165545671
+        },
+        "image-artifact-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 21,
+          "false_positives": 64,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.24705882352941178,
+          "false_positives_per_volume": 2.6666666666666665,
+          "voxel_dice": 0.5689570752407377
+        },
+        "fbp-reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 21,
+          "false_positives": 0,
+          "lesion_recall": 1.0,
+          "lesion_precision": 1.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.7618577075098815
+        },
+        "fbp-low-dose": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 21,
+          "false_positives": 6,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.7777777777777778,
+          "false_positives_per_volume": 0.25,
+          "voxel_dice": 0.703842230533832
+        }
+      },
+      "p50_ms": 179.312969,
+      "p95_ms": 366.39473775
+    }
+  },
+  "paired_bootstrap": {
+    "recall_change_ci_95": [
+      0.0,
+      0.08139534883720931
+    ],
+    "fp_per_volume_change_ci_95": [
+      -0.4375,
+      -0.010416666666666666
+    ]
+  },
+  "metrology": {
+    "image": {
+      "volumes": 48,
+      "measured": 48,
+      "metrics": {
+        "diameter": {
+          "mae_mm": 0.014576719303131128,
+          "half_width_mm": 0.023103441772461153,
+          "covered": 40,
+          "measured": 48
+        },
+        "shell": {
+          "mae_mm": 0.01891447558720907,
+          "half_width_mm": 0.03382017883300792,
+          "covered": 38,
+          "measured": 48
+        }
+      }
+    },
+    "fbp": {
+      "volumes": 48,
+      "measured": 48,
+      "metrics": {
+        "diameter": {
+          "mae_mm": 0.0362842498397827,
+          "half_width_mm": 0.042177782287597054,
+          "covered": 35,
+          "measured": 48
+        },
+        "shell": {
+          "mae_mm": 0.01575893788337707,
+          "half_width_mm": 0.028524897842407193,
+          "covered": 40,
+          "measured": 48
+        }
+      }
+    },
+    "by_regime": {
+      "image-reference": {
+        "volumes": 24,
+        "measured": 24,
+        "metrics": {
+          "diameter": {
+            "mae_mm": 0.012965876096089715,
+            "covered": 22
+          },
+          "shell": {
+            "mae_mm": 0.013692135445276902,
+            "covered": 22
+          }
+        }
+      },
+      "image-artifact-shift": {
+        "volumes": 24,
+        "measured": 24,
+        "metrics": {
+          "diameter": {
+            "mae_mm": 0.016187562510172542,
+            "covered": 18
+          },
+          "shell": {
+            "mae_mm": 0.02413681572914124,
+            "covered": 16
+          }
+        }
+      },
+      "fbp-reference": {
+        "volumes": 24,
+        "measured": 24,
+        "metrics": {
+          "diameter": {
+            "mae_mm": 0.030907190589904692,
+            "covered": 23
+          },
+          "shell": {
+            "mae_mm": 0.013576435031890858,
+            "covered": 20
+          }
+        }
+      },
+      "fbp-low-dose": {
+        "volumes": 24,
+        "measured": 24,
+        "metrics": {
+          "diameter": {
+            "mae_mm": 0.0416613090896607,
+            "covered": 12
+          },
+          "shell": {
+            "mae_mm": 0.017941440734863284,
+            "covered": 20
+          }
+        }
+      }
+    }
+  },
+  "repeatability": {
+    "scheduled_pairs": 24,
+    "statistics": {
+      "diameter": {
+        "accepted_pairs": 24,
+        "median_absolute_difference_mm": 0.0008778572082519531,
+        "p95_absolute_difference_mm": 0.005333232879638668,
+        "mean_difference_mm": -0.00010657310485839844,
+        "repeatability_limits_mm": [
+          -0.004540714338383247,
+          0.00432756812866645
+        ]
+      },
+      "shell": {
+        "accepted_pairs": 24,
+        "median_absolute_difference_mm": 0.0035408735275268555,
+        "p95_absolute_difference_mm": 0.007309186458587645,
+        "mean_difference_mm": 0.000688562790552775,
+        "repeatability_limits_mm": [
+          -0.00762743591503113,
+          0.00900456149613668
+        ]
+      }
+    }
+  }
+}

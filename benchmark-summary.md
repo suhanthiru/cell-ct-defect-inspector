@@ -63,3 +63,5 @@ python -m unittest discover -s tests -v
 - [Smoke training](evidence/smoke/training.json) and [smoke benchmark](evidence/smoke/benchmark.json) document the short functional run. Its untrained-quality U-Net detected no lesions. The study was the meaningful model evaluation.
 
 The Python suite passed 15 tests covering split leakage, repeatability, anisotropic metrology, component matching, API upload validation, and quality rejection. A real headless Chromium session passed its review workflow and mobile layout checks. See the [defective-scan capture](evidence/study/demo-defective.png) and [poor-acquisition capture](evidence/study/demo-review.png). The asset upload accepts a limited normalized NPZ fixture format. This study does not use real cells or real scanner images.
+
+An independent evaluation regenerated all 248 volumes in a fresh directory and reused the bundled checkpoint. The manifest, selected settings, all 288 prediction masks, aggregate detection metrics, and metrology errors matched exactly. Inference wall times varied when rerun.

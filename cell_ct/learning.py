@@ -96,6 +96,9 @@ def train(path: Path, run: Path, seed: int, epochs: int, threads: int) -> dict:
     configure(seed, threads)
     rng = np.random.default_rng(seed)
     manifest = load_manifest(path)
+    if manifest["schema"] == 2 and manifest["stage"] != "development":
+        raise ValueError("Projection training requires the development manifest")
+    projection_study = manifest["schema"] == 2
     scans = {}
     for split in ("train", "validation"):
         scans[split] = [read_scan(path, case) for case in manifest["cases"] if case["split"] == split]
@@ -125,6 +128,12 @@ def train(path: Path, run: Path, seed: int, epochs: int, threads: int) -> dict:
             selected = [samples[index] for index in order[start:start + 12]]
             image = torch.from_numpy(np.stack([train_windows[vol][z] for vol, z in selected]))
             label = torch.from_numpy(np.stack([truth[vol][z] for vol, z in selected])[:, None])
+            if projection_study:
+                flip = tuple(axis for axis in (-2, -1) if rng.integers(0, 2))
+                if flip:
+                    image = image.flip(flip)
+                    label = label.flip(flip)
+                image = image * float(rng.uniform(0.93, 1.07)) + float(rng.uniform(-0.03, 0.03))
             optimizer.zero_grad(set_to_none=True)
             loss = _loss(model(image), label)
             loss.backward()
@@ -162,5 +171,7 @@ def train(path: Path, run: Path, seed: int, epochs: int, threads: int) -> dict:
         "best_validation_dice": best,
         "history": history,
     }
+    if projection_study:
+        result["augmentation"] = "flips and global contrast/offset jitter"
     (run / "training.json").write_text(json.dumps(result, indent=2) + "\n")
     return result

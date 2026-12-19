@@ -1,0 +1,4273 @@
+{
+  "schema": 2,
+  "profile": "projection-study",
+  "stage": "test",
+  "seed": 261892,
+  "shape_zyx": [
+    24,
+    56,
+    56
+  ],
+  "cases": [
+    {
+      "id": "p2-test-image-reference-000",
+      "seed": 717204579011895486,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5737,
+        0.2776,
+        0.2883
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.08892,
+        "nominal_shell_thickness_mm": 0.83008,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.50321,
+          "noise_sigma_intensity": 0.0382,
+          "ring_amplitude": 0.00855,
+          "streak_amplitude": 0.00361
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-001",
+      "seed": 863881862892572357,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5993,
+        0.2587,
+        0.2773
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.13766,
+        "nominal_shell_thickness_mm": 0.86791,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              1.75965,
+              -2.07631,
+              1.76297
+            ],
+            "semiaxes_zyx_mm": [
+              0.83934,
+              0.71883,
+              0.87432
+            ],
+            "analytic_equivalent_diameter_mm": 1.616,
+            "voxel_count": 48
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.44501,
+          "noise_sigma_intensity": 0.02058,
+          "ring_amplitude": 0.0158,
+          "streak_amplitude": 0.01072
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-002",
+      "seed": 2663705272755239420,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.593,
+        0.2758,
+        0.269
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.77988,
+        "nominal_shell_thickness_mm": 0.80093,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.06077,
+              -3.30618,
+              0.96797
+            ],
+            "semiaxes_zyx_mm": [
+              1.18283,
+              1.06157,
+              1.0273
+            ],
+            "analytic_equivalent_diameter_mm": 2.17714,
+            "voxel_count": 123
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.53103,
+          "noise_sigma_intensity": 0.03834,
+          "ring_amplitude": 0.01268,
+          "streak_amplitude": 0.00663
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-003",
+      "seed": 2672136731224488053,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5429,
+        0.2556,
+        0.2766
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.46357,
+        "nominal_shell_thickness_mm": 0.98548,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              1.47381,
+              0.49445,
+              2.84202
+            ],
+            "semiaxes_zyx_mm": [
+              1.18022,
+              0.92209,
+              1.18771
+            ],
+            "analytic_equivalent_diameter_mm": 2.17861,
+            "voxel_count": 139
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.33902,
+          "noise_sigma_intensity": 0.02451,
+          "ring_amplitude": 0.01981,
+          "streak_amplitude": 0.00106
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-004",
+      "seed": 3214480211657838614,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.526,
+        0.276,
+        0.271
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.03641,
+        "nominal_shell_thickness_mm": 0.8156,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.52395,
+          "noise_sigma_intensity": 0.04513,
+          "ring_amplitude": 0.01046,
+          "streak_amplitude": 0.00585
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-005",
+      "seed": 2754675806479168491,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5109,
+        0.2873,
+        0.284
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.42864,
+        "nominal_shell_thickness_mm": 1.04929,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.33154,
+              -0.69403,
+              -2.96621
+            ],
+            "semiaxes_zyx_mm": [
+              0.95053,
+              0.87849,
+              0.80949
+            ],
+            "analytic_equivalent_diameter_mm": 1.75524,
+            "voxel_count": 68
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.35383,
+          "noise_sigma_intensity": 0.03006,
+          "ring_amplitude": 0.00912,
+          "streak_amplitude": 0.01199
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-006",
+      "seed": 571503295024126255,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.6274,
+        0.2758,
+        0.2558
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.62434,
+        "nominal_shell_thickness_mm": 0.87595,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -0.12266,
+              0.97782,
+              3.16024
+            ],
+            "semiaxes_zyx_mm": [
+              1.24236,
+              0.95161,
+              1.26448
+            ],
+            "analytic_equivalent_diameter_mm": 2.28684,
+            "voxel_count": 147
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.32608,
+          "noise_sigma_intensity": 0.03134,
+          "ring_amplitude": 0.01939,
+          "streak_amplitude": 0.00372
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-007",
+      "seed": 3223577000503444272,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "layer-offset",
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5709,
+        0.2693,
+        0.2824
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.97618,
+        "nominal_shell_thickness_mm": 0.84732,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -0.38729,
+              -2.17191,
+              -1.96676
+            ],
+            "semiaxes_zyx_mm": [
+              0.54102,
+              0.57509,
+              0.5011
+            ],
+            "analytic_equivalent_diameter_mm": 1.07643,
+            "voxel_count": 16
+          },
+          {
+            "id": 2,
+            "kind": "void",
+            "center_zyx_mm": [
+              -1.1681,
+              1.69545,
+              2.36055
+            ],
+            "semiaxes_zyx_mm": [
+              0.76582,
+              0.59408,
+              0.53401
+            ],
+            "analytic_equivalent_diameter_mm": 1.24797,
+            "voxel_count": 21
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.37242,
+          "noise_sigma_intensity": 0.02591,
+          "ring_amplitude": 0.01592,
+          "streak_amplitude": 0.00431
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-008",
+      "seed": 2760381655214885144,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6034,
+        0.277,
+        0.2575
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.34985,
+        "nominal_shell_thickness_mm": 0.94561,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.47764,
+          "noise_sigma_intensity": 0.03908,
+          "ring_amplitude": 0.0119,
+          "streak_amplitude": 0.00607
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-009",
+      "seed": 4485754117010603647,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5347,
+        0.2697,
+        0.2573
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.87212,
+        "nominal_shell_thickness_mm": 0.85491,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.07385,
+              2.37758,
+              -2.21465
+            ],
+            "semiaxes_zyx_mm": [
+              1.42273,
+              1.19284,
+              1.39824
+            ],
+            "analytic_equivalent_diameter_mm": 2.66763,
+            "voxel_count": 264
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.42061,
+          "noise_sigma_intensity": 0.02592,
+          "ring_amplitude": 0.01674,
+          "streak_amplitude": 0.00873
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-010",
+      "seed": 692952122031452402,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5273,
+        0.2674,
+        0.262
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.00442,
+        "nominal_shell_thickness_mm": 0.958,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.69184,
+              -2.54285,
+              0.557
+            ],
+            "semiaxes_zyx_mm": [
+              1.24041,
+              1.12246,
+              1.26838
+            ],
+            "analytic_equivalent_diameter_mm": 2.41745,
+            "voxel_count": 192
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.42903,
+          "noise_sigma_intensity": 0.02849,
+          "ring_amplitude": 0.01124,
+          "streak_amplitude": 0.01028
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-011",
+      "seed": 989576638080754778,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.4848,
+        0.2847,
+        0.2676
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.32227,
+        "nominal_shell_thickness_mm": 0.89355,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.41525,
+              -1.63866,
+              2.4331
+            ],
+            "semiaxes_zyx_mm": [
+              0.99836,
+              0.71304,
+              0.81292
+            ],
+            "analytic_equivalent_diameter_mm": 1.66666,
+            "voxel_count": 69
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.48913,
+          "noise_sigma_intensity": 0.02739,
+          "ring_amplitude": 0.01345,
+          "streak_amplitude": 9e-05
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-012",
+      "seed": 561598172054796850,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5132,
+        0.2661,
+        0.2893
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.90936,
+        "nominal_shell_thickness_mm": 0.86242,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.47829,
+          "noise_sigma_intensity": 0.033,
+          "ring_amplitude": 0.01431,
+          "streak_amplitude": 0.00535
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-013",
+      "seed": 100640883126378421,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5349,
+        0.2617,
+        0.2785
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.50929,
+        "nominal_shell_thickness_mm": 0.8198,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.61571,
+              1.49566,
+              1.8537
+            ],
+            "semiaxes_zyx_mm": [
+              0.76813,
+              0.96682,
+              0.80649
+            ],
+            "analytic_equivalent_diameter_mm": 1.68587,
+            "voxel_count": 58
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.53143,
+          "noise_sigma_intensity": 0.025,
+          "ring_amplitude": 0.01671,
+          "streak_amplitude": 0.00574
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-014",
+      "seed": 785129220781283284,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5873,
+        0.2715,
+        0.2715
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.99894,
+        "nominal_shell_thickness_mm": 0.92598,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.80342,
+              0.11818,
+              -2.35086
+            ],
+            "semiaxes_zyx_mm": [
+              0.65726,
+              0.56376,
+              0.63667
+            ],
+            "analytic_equivalent_diameter_mm": 1.23579,
+            "voxel_count": 21
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.31379,
+          "noise_sigma_intensity": 0.04186,
+          "ring_amplitude": 0.01701,
+          "streak_amplitude": 0.01034
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-015",
+      "seed": 2802904258263180879,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "inclusion",
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5473,
+        0.2887,
+        0.292
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.39434,
+        "nominal_shell_thickness_mm": 1.04768,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.09249,
+              -2.49773,
+              0.67685
+            ],
+            "semiaxes_zyx_mm": [
+              0.90517,
+              0.76086,
+              0.73633
+            ],
+            "analytic_equivalent_diameter_mm": 1.5949,
+            "voxel_count": 47
+          },
+          {
+            "id": 2,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              1.60606,
+              2.8671,
+              -0.5698
+            ],
+            "semiaxes_zyx_mm": [
+              0.58272,
+              0.57474,
+              0.54113
+            ],
+            "analytic_equivalent_diameter_mm": 1.13181,
+            "voxel_count": 22
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.46836,
+          "noise_sigma_intensity": 0.03851,
+          "ring_amplitude": 0.01437,
+          "streak_amplitude": 0.00495
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-016",
+      "seed": 3377178540768153882,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5978,
+        0.2539,
+        0.2692
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.37214,
+        "nominal_shell_thickness_mm": 0.92186,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.35748,
+          "noise_sigma_intensity": 0.02899,
+          "ring_amplitude": 0.01573,
+          "streak_amplitude": 0.0071
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-017",
+      "seed": 310621724968795600,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5443,
+        0.2801,
+        0.2761
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.27573,
+        "nominal_shell_thickness_mm": 0.95974,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.67642,
+              1.65008,
+              -2.08973
+            ],
+            "semiaxes_zyx_mm": [
+              0.62525,
+              0.61767,
+              0.64863
+            ],
+            "analytic_equivalent_diameter_mm": 1.26076,
+            "voxel_count": 25
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.51648,
+          "noise_sigma_intensity": 0.02007,
+          "ring_amplitude": 0.01894,
+          "streak_amplitude": 1e-05
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-018",
+      "seed": 754455304600005374,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5679,
+        0.2607,
+        0.2604
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.91251,
+        "nominal_shell_thickness_mm": 0.99921,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.28866,
+              2.29254,
+              -1.32906
+            ],
+            "semiaxes_zyx_mm": [
+              1.21934,
+              1.07032,
+              1.02594
+            ],
+            "analytic_equivalent_diameter_mm": 2.20437,
+            "voxel_count": 142
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.35125,
+          "noise_sigma_intensity": 0.04441,
+          "ring_amplitude": 0.01485,
+          "streak_amplitude": 0.00055
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-019",
+      "seed": 3382582494776517623,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5554,
+        0.2622,
+        0.2918
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.80961,
+        "nominal_shell_thickness_mm": 0.79712,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -0.83662,
+              1.70943,
+              -2.62614
+            ],
+            "semiaxes_zyx_mm": [
+              1.09089,
+              0.85797,
+              0.67729
+            ],
+            "analytic_equivalent_diameter_mm": 1.71806,
+            "voxel_count": 56
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.33984,
+          "noise_sigma_intensity": 0.03803,
+          "ring_amplitude": 0.00835,
+          "streak_amplitude": 0.0058
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-020",
+      "seed": 4565027160692216855,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5226,
+        0.2654,
+        0.2685
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.84234,
+        "nominal_shell_thickness_mm": 1.00295,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.50241,
+          "noise_sigma_intensity": 0.04302,
+          "ring_amplitude": 0.01123,
+          "streak_amplitude": 0.01065
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-021",
+      "seed": 3444648246755199983,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "circular",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.6354,
+        0.2573,
+        0.2903
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.37065,
+        "nominal_shell_thickness_mm": 0.86882,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              1.03712,
+              -0.9458,
+              2.59589
+            ],
+            "semiaxes_zyx_mm": [
+              0.78308,
+              0.70939,
+              0.656
+            ],
+            "analytic_equivalent_diameter_mm": 1.42855,
+            "voxel_count": 33
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.42423,
+          "noise_sigma_intensity": 0.03554,
+          "ring_amplitude": 0.01587,
+          "streak_amplitude": 0.00803
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-022",
+      "seed": 1326809474925144983,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "tilted",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.495,
+        0.2669,
+        0.2704
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.08009,
+        "nominal_shell_thickness_mm": 0.92085,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.74957,
+              0.43277,
+              2.65784
+            ],
+            "semiaxes_zyx_mm": [
+              1.12681,
+              0.9478,
+              0.84308
+            ],
+            "analytic_equivalent_diameter_mm": 1.93127,
+            "voxel_count": 105
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.48625,
+          "noise_sigma_intensity": 0.04262,
+          "ring_amplitude": 0.01551,
+          "streak_amplitude": 0.0038
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-reference-023",
+      "seed": 252446638067503584,
+      "split": "test",
+      "regime": "image-reference",
+      "geometry": "eccentric",
+      "artifact": "routine",
+      "lesion_kinds": [
+        "void",
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.4996,
+        0.2664,
+        0.2588
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.40796,
+        "nominal_shell_thickness_mm": 1.04947,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.25515,
+              -2.83709,
+              -1.10385
+            ],
+            "semiaxes_zyx_mm": [
+              0.64522,
+              0.56275,
+              0.62827
+            ],
+            "analytic_equivalent_diameter_mm": 1.22204,
+            "voxel_count": 28
+          },
+          {
+            "id": 2,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.94653,
+              2.39736,
+              1.15045
+            ],
+            "semiaxes_zyx_mm": [
+              1.12523,
+              1.08194,
+              0.79913
+            ],
+            "analytic_equivalent_diameter_mm": 1.98176,
+            "voxel_count": 122
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.53196,
+          "noise_sigma_intensity": 0.04232,
+          "ring_amplitude": 0.01988,
+          "streak_amplitude": 0.00429
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-000",
+      "seed": 3548105419736842284,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5236,
+        0.2787,
+        0.2738
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.59249,
+        "nominal_shell_thickness_mm": 0.83702,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.64647,
+          "noise_sigma_intensity": 0.05909,
+          "ring_amplitude": 0.03639,
+          "streak_amplitude": 0.04769
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-001",
+      "seed": 3245800442391250179,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6286,
+        0.2778,
+        0.2715
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.63845,
+        "nominal_shell_thickness_mm": 0.91222,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.73179,
+              -2.1369,
+              -2.08193
+            ],
+            "semiaxes_zyx_mm": [
+              0.93861,
+              1.1974,
+              1.08349
+            ],
+            "analytic_equivalent_diameter_mm": 2.13573,
+            "voxel_count": 108
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.64518,
+          "noise_sigma_intensity": 0.0444,
+          "ring_amplitude": 0.02424,
+          "streak_amplitude": 0.02911
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-002",
+      "seed": 4191838300196937660,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.6188,
+        0.2557,
+        0.2569
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.99475,
+        "nominal_shell_thickness_mm": 0.82501,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.67839,
+              -2.57481,
+              -1.44052
+            ],
+            "semiaxes_zyx_mm": [
+              1.07567,
+              0.78137,
+              1.04823
+            ],
+            "analytic_equivalent_diameter_mm": 1.91732,
+            "voxel_count": 96
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.78247,
+          "noise_sigma_intensity": 0.04693,
+          "ring_amplitude": 0.03315,
+          "streak_amplitude": 0.02497
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-003",
+      "seed": 4545294363520048040,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6223,
+        0.2803,
+        0.2791
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.52141,
+        "nominal_shell_thickness_mm": 1.02601,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.7857,
+              0.5549,
+              2.42403
+            ],
+            "semiaxes_zyx_mm": [
+              0.99175,
+              1.08307,
+              0.88313
+            ],
+            "analytic_equivalent_diameter_mm": 1.96513,
+            "voxel_count": 82
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.89646,
+          "noise_sigma_intensity": 0.06153,
+          "ring_amplitude": 0.02999,
+          "streak_amplitude": 0.03977
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-004",
+      "seed": 2354183350838595452,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6391,
+        0.2714,
+        0.2889
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.86782,
+        "nominal_shell_thickness_mm": 1.04481,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.63173,
+          "noise_sigma_intensity": 0.05581,
+          "ring_amplitude": 0.04138,
+          "streak_amplitude": 0.03601
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-005",
+      "seed": 2130317357900112205,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5553,
+        0.2679,
+        0.2582
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.10594,
+        "nominal_shell_thickness_mm": 1.03008,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -0.89623,
+              -2.33801,
+              1.01464
+            ],
+            "semiaxes_zyx_mm": [
+              0.70413,
+              0.52043,
+              0.67334
+            ],
+            "analytic_equivalent_diameter_mm": 1.25443,
+            "voxel_count": 29
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.73723,
+          "noise_sigma_intensity": 0.06063,
+          "ring_amplitude": 0.04162,
+          "streak_amplitude": 0.02261
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-006",
+      "seed": 2622009992369645316,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6252,
+        0.2841,
+        0.2629
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.83024,
+        "nominal_shell_thickness_mm": 0.94315,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.32082,
+              -1.68798,
+              -2.02734
+            ],
+            "semiaxes_zyx_mm": [
+              1.33712,
+              1.46369,
+              1.04775
+            ],
+            "analytic_equivalent_diameter_mm": 2.54091,
+            "voxel_count": 187
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.66453,
+          "noise_sigma_intensity": 0.05683,
+          "ring_amplitude": 0.02278,
+          "streak_amplitude": 0.02658
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-007",
+      "seed": 496993315594434575,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "void",
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5137,
+        0.2643,
+        0.277
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.1013,
+        "nominal_shell_thickness_mm": 0.95112,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.77626,
+              -0.97423,
+              2.20267
+            ],
+            "semiaxes_zyx_mm": [
+              0.98594,
+              0.70262,
+              0.73379
+            ],
+            "analytic_equivalent_diameter_mm": 1.59616,
+            "voxel_count": 54
+          },
+          {
+            "id": 2,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.74806,
+              1.35622,
+              -2.7844
+            ],
+            "semiaxes_zyx_mm": [
+              1.09994,
+              0.91873,
+              0.93082
+            ],
+            "analytic_equivalent_diameter_mm": 1.95962,
+            "voxel_count": 105
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.72231,
+          "noise_sigma_intensity": 0.06696,
+          "ring_amplitude": 0.03795,
+          "streak_amplitude": 0.03113
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-008",
+      "seed": 3967517780617225832,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6163,
+        0.2545,
+        0.2771
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.88916,
+        "nominal_shell_thickness_mm": 0.93165,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.89135,
+          "noise_sigma_intensity": 0.0639,
+          "ring_amplitude": 0.0302,
+          "streak_amplitude": 0.04658
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-009",
+      "seed": 2089252367364461646,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5192,
+        0.2566,
+        0.2646
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.5705,
+        "nominal_shell_thickness_mm": 0.78331,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.63954,
+              -1.11636,
+              2.33088
+            ],
+            "semiaxes_zyx_mm": [
+              0.9354,
+              0.82335,
+              0.93189
+            ],
+            "analytic_equivalent_diameter_mm": 1.79065,
+            "voxel_count": 84
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.76486,
+          "noise_sigma_intensity": 0.05246,
+          "ring_amplitude": 0.02565,
+          "streak_amplitude": 0.04285
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-010",
+      "seed": 2593729763945597454,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5118,
+        0.2705,
+        0.2919
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.64866,
+        "nominal_shell_thickness_mm": 1.02001,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.06376,
+              -0.62733,
+              -2.66768
+            ],
+            "semiaxes_zyx_mm": [
+              1.23991,
+              1.18032,
+              0.8846
+            ],
+            "analytic_equivalent_diameter_mm": 2.17976,
+            "voxel_count": 132
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.75037,
+          "noise_sigma_intensity": 0.05773,
+          "ring_amplitude": 0.02397,
+          "streak_amplitude": 0.04347
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-011",
+      "seed": 3460715580077187978,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5279,
+        0.2643,
+        0.284
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.32823,
+        "nominal_shell_thickness_mm": 0.89779,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              1.46852,
+              -3.00274,
+              0.9449
+            ],
+            "semiaxes_zyx_mm": [
+              0.67204,
+              0.72878,
+              0.51195
+            ],
+            "analytic_equivalent_diameter_mm": 1.26116,
+            "voxel_count": 26
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.88123,
+          "noise_sigma_intensity": 0.05914,
+          "ring_amplitude": 0.03968,
+          "streak_amplitude": 0.02231
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-012",
+      "seed": 316940846259322945,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.522,
+        0.2837,
+        0.2891
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.80956,
+        "nominal_shell_thickness_mm": 0.81605,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.89045,
+          "noise_sigma_intensity": 0.05129,
+          "ring_amplitude": 0.03844,
+          "streak_amplitude": 0.02504
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-013",
+      "seed": 3368132242559060118,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6213,
+        0.2884,
+        0.276
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.99583,
+        "nominal_shell_thickness_mm": 1.00322,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.05303,
+              1.62385,
+              -2.33996
+            ],
+            "semiaxes_zyx_mm": [
+              1.27317,
+              1.05403,
+              0.94747
+            ],
+            "analytic_equivalent_diameter_mm": 2.1667,
+            "voxel_count": 112
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.89517,
+          "noise_sigma_intensity": 0.05773,
+          "ring_amplitude": 0.02591,
+          "streak_amplitude": 0.04653
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-014",
+      "seed": 1209689712322123166,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5718,
+        0.281,
+        0.2582
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.33936,
+        "nominal_shell_thickness_mm": 0.8178,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.06432,
+              -2.3655,
+              -2.4201
+            ],
+            "semiaxes_zyx_mm": [
+              1.06958,
+              1.06175,
+              0.85217
+            ],
+            "analytic_equivalent_diameter_mm": 1.97826,
+            "voxel_count": 99
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.76002,
+          "noise_sigma_intensity": 0.04804,
+          "ring_amplitude": 0.03294,
+          "streak_amplitude": 0.0475
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-015",
+      "seed": 606575360980919437,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "layer-offset",
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.4893,
+        0.2783,
+        0.2839
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.19419,
+        "nominal_shell_thickness_mm": 0.82329,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.77234,
+              3.04479,
+              1.07464
+            ],
+            "semiaxes_zyx_mm": [
+              0.79855,
+              0.75054,
+              0.78951
+            ],
+            "analytic_equivalent_diameter_mm": 1.55851,
+            "voxel_count": 54
+          },
+          {
+            "id": 2,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.42115,
+              -2.50103,
+              -1.22201
+            ],
+            "semiaxes_zyx_mm": [
+              0.92807,
+              0.92114,
+              0.90622
+            ],
+            "analytic_equivalent_diameter_mm": 1.83686,
+            "voxel_count": 84
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.8109,
+          "noise_sigma_intensity": 0.04465,
+          "ring_amplitude": 0.03632,
+          "streak_amplitude": 0.0483
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-016",
+      "seed": 1246340194758576289,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6023,
+        0.2705,
+        0.2596
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.64906,
+        "nominal_shell_thickness_mm": 0.78683,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.69166,
+          "noise_sigma_intensity": 0.06328,
+          "ring_amplitude": 0.04269,
+          "streak_amplitude": 0.03783
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-017",
+      "seed": 2377847485079141584,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5156,
+        0.2713,
+        0.2657
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.09844,
+        "nominal_shell_thickness_mm": 0.81826,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.08418,
+              -2.37751,
+              0.53533
+            ],
+            "semiaxes_zyx_mm": [
+              1.50696,
+              1.08314,
+              1.19883
+            ],
+            "analytic_equivalent_diameter_mm": 2.50156,
+            "voxel_count": 224
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.80689,
+          "noise_sigma_intensity": 0.05688,
+          "ring_amplitude": 0.03135,
+          "streak_amplitude": 0.03364
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-018",
+      "seed": 4103747840380874751,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5165,
+        0.2736,
+        0.2785
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.69743,
+        "nominal_shell_thickness_mm": 0.87767,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -0.60697,
+              -2.81566,
+              -0.41538
+            ],
+            "semiaxes_zyx_mm": [
+              1.03835,
+              0.8191,
+              0.77527
+            ],
+            "analytic_equivalent_diameter_mm": 1.74076,
+            "voxel_count": 72
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.78973,
+          "noise_sigma_intensity": 0.06361,
+          "ring_amplitude": 0.02595,
+          "streak_amplitude": 0.03894
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-019",
+      "seed": 2524772972585260771,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.4948,
+        0.2731,
+        0.2552
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.86024,
+        "nominal_shell_thickness_mm": 0.92265,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.66151,
+              -2.53422,
+              1.23632
+            ],
+            "semiaxes_zyx_mm": [
+              1.1962,
+              1.24496,
+              1.2475
+            ],
+            "analytic_equivalent_diameter_mm": 2.45865,
+            "voxel_count": 230
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.78621,
+          "noise_sigma_intensity": 0.04601,
+          "ring_amplitude": 0.02374,
+          "streak_amplitude": 0.03671
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-020",
+      "seed": 3971928708914097465,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5177,
+        0.2799,
+        0.2671
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.9735,
+        "nominal_shell_thickness_mm": 0.79666,
+        "lesions": [],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.71203,
+          "noise_sigma_intensity": 0.06159,
+          "ring_amplitude": 0.02722,
+          "streak_amplitude": 0.02433
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-021",
+      "seed": 29534902608009313,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "circular",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5208,
+        0.2656,
+        0.2654
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.78479,
+        "nominal_shell_thickness_mm": 0.86132,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.20752,
+              -2.45481,
+              -0.48835
+            ],
+            "semiaxes_zyx_mm": [
+              0.50956,
+              0.52311,
+              0.5587
+            ],
+            "analytic_equivalent_diameter_mm": 1.06012,
+            "voxel_count": 17
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.87606,
+          "noise_sigma_intensity": 0.04616,
+          "ring_amplitude": 0.03845,
+          "streak_amplitude": 0.04453
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-022",
+      "seed": 230872139038151399,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "tilted",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6044,
+        0.2551,
+        0.2848
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.46201,
+        "nominal_shell_thickness_mm": 0.85729,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.63419,
+              0.03698,
+              2.33805
+            ],
+            "semiaxes_zyx_mm": [
+              1.03065,
+              1.03591,
+              1.34496
+            ],
+            "analytic_equivalent_diameter_mm": 2.25637,
+            "voxel_count": 138
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.7497,
+          "noise_sigma_intensity": 0.06511,
+          "ring_amplitude": 0.0381,
+          "streak_amplitude": 0.04459
+        }
+      }
+    },
+    {
+      "id": "p2-test-image-artifact-shift-023",
+      "seed": 1258223666722722352,
+      "split": "test",
+      "regime": "image-artifact-shift",
+      "geometry": "eccentric",
+      "artifact": "stress",
+      "lesion_kinds": [
+        "inclusion",
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.511,
+        0.2635,
+        0.2823
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.19363,
+        "nominal_shell_thickness_mm": 1.00841,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.71237,
+              2.62669,
+              -1.03826
+            ],
+            "semiaxes_zyx_mm": [
+              0.71652,
+              0.78042,
+              0.62011
+            ],
+            "analytic_equivalent_diameter_mm": 1.40509,
+            "voxel_count": 41
+          },
+          {
+            "id": 2,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              1.09007,
+              -2.15421,
+              0.88703
+            ],
+            "semiaxes_zyx_mm": [
+              1.19812,
+              1.08064,
+              0.93827
+            ],
+            "analytic_equivalent_diameter_mm": 2.13403,
+            "voxel_count": 131
+          }
+        ],
+        "artifact": {
+          "model": "image-space-approximation",
+          "blur_sigma_xy_voxels": 0.71192,
+          "noise_sigma_intensity": 0.05933,
+          "ring_amplitude": 0.0209,
+          "streak_amplitude": 0.04348
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-000",
+      "seed": 4011023074878845539,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6208,
+        0.2872,
+        0.2632
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.06104,
+        "nominal_shell_thickness_mm": 1.03456,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 67,
+          "incident_photons_per_bin": 23773,
+          "detector_gain_sigma": 0.001814,
+          "detector_center_offset_mm": -0.0051218,
+          "detector_spacing_mm": 0.2632,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0360932,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-001",
+      "seed": 1357432142907947923,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5478,
+        0.2578,
+        0.2724
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.91903,
+        "nominal_shell_thickness_mm": 0.84083,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.70957,
+              -2.5687,
+              0.93015
+            ],
+            "semiaxes_zyx_mm": [
+              0.72225,
+              0.60565,
+              0.62052
+            ],
+            "analytic_equivalent_diameter_mm": 1.29494,
+            "voxel_count": 30
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 71,
+          "incident_photons_per_bin": 22203,
+          "detector_gain_sigma": 0.002996,
+          "detector_center_offset_mm": 0.0062219,
+          "detector_spacing_mm": 0.2578,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0441579,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-002",
+      "seed": 4423453253263999715,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5785,
+        0.2653,
+        0.2816
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.39084,
+        "nominal_shell_thickness_mm": 0.89915,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -0.62315,
+              -2.31334,
+              -1.37559
+            ],
+            "semiaxes_zyx_mm": [
+              1.34456,
+              0.92506,
+              0.88423
+            ],
+            "analytic_equivalent_diameter_mm": 2.06444,
+            "voxel_count": 105
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 61,
+          "incident_photons_per_bin": 23232,
+          "detector_gain_sigma": 0.0039642,
+          "detector_center_offset_mm": -0.0446271,
+          "detector_spacing_mm": 0.2653,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0432509,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-003",
+      "seed": 1360445983323489326,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6363,
+        0.2705,
+        0.2775
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.56112,
+        "nominal_shell_thickness_mm": 0.9866,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -1.27446,
+              -2.6658,
+              -1.65248
+            ],
+            "semiaxes_zyx_mm": [
+              0.88924,
+              0.74914,
+              0.76381
+            ],
+            "analytic_equivalent_diameter_mm": 1.59669,
+            "voxel_count": 41
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 68,
+          "incident_photons_per_bin": 22118,
+          "detector_gain_sigma": 0.0038044,
+          "detector_center_offset_mm": 0.0260243,
+          "detector_spacing_mm": 0.2705,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0265936,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-004",
+      "seed": 3445065622329502324,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.4912,
+        0.2598,
+        0.2832
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.03085,
+        "nominal_shell_thickness_mm": 0.84686,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 73,
+          "incident_photons_per_bin": 18607,
+          "detector_gain_sigma": 0.0034366,
+          "detector_center_offset_mm": 0.0038509,
+          "detector_spacing_mm": 0.2598,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0351755,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-005",
+      "seed": 4484001434337533483,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5226,
+        0.2596,
+        0.2868
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.568,
+        "nominal_shell_thickness_mm": 0.96686,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.82995,
+              -2.21261,
+              -1.04795
+            ],
+            "semiaxes_zyx_mm": [
+              1.05368,
+              1.11364,
+              1.18207
+            ],
+            "analytic_equivalent_diameter_mm": 2.23047,
+            "voxel_count": 147
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 67,
+          "incident_photons_per_bin": 23209,
+          "detector_gain_sigma": 0.0018647,
+          "detector_center_offset_mm": -0.0092594,
+          "detector_spacing_mm": 0.2596,
+          "detector_bins": 85,
+          "angle_offset_rad": 0.033648,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-006",
+      "seed": 1998812975919898295,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6285,
+        0.2688,
+        0.272
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.1766,
+        "nominal_shell_thickness_mm": 0.82861,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.73188,
+              -1.93109,
+              1.6234
+            ],
+            "semiaxes_zyx_mm": [
+              1.51529,
+              1.05783,
+              1.26076
+            ],
+            "analytic_equivalent_diameter_mm": 2.52859,
+            "voxel_count": 181
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 67,
+          "incident_photons_per_bin": 19917,
+          "detector_gain_sigma": 0.0026233,
+          "detector_center_offset_mm": -0.0098782,
+          "detector_spacing_mm": 0.2688,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.015854,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-007",
+      "seed": 2638046487964368992,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "inclusion",
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6357,
+        0.2926,
+        0.2863
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.31189,
+        "nominal_shell_thickness_mm": 0.91283,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.10745,
+              2.76452,
+              -0.21658
+            ],
+            "semiaxes_zyx_mm": [
+              1.23448,
+              0.79714,
+              1.1367
+            ],
+            "analytic_equivalent_diameter_mm": 2.07611,
+            "voxel_count": 87
+          },
+          {
+            "id": 2,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              1.45519,
+              -2.65181,
+              0.1538
+            ],
+            "semiaxes_zyx_mm": [
+              1.25574,
+              1.22268,
+              1.17163
+            ],
+            "analytic_equivalent_diameter_mm": 2.43238,
+            "voxel_count": 142
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 64,
+          "incident_photons_per_bin": 21783,
+          "detector_gain_sigma": 0.0018374,
+          "detector_center_offset_mm": -0.0376938,
+          "detector_spacing_mm": 0.2863,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0354491,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-008",
+      "seed": 128222053813886667,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.4957,
+        0.2853,
+        0.2841
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.95561,
+        "nominal_shell_thickness_mm": 0.79094,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 65,
+          "incident_photons_per_bin": 16711,
+          "detector_gain_sigma": 0.0036767,
+          "detector_center_offset_mm": 0.0211792,
+          "detector_spacing_mm": 0.2841,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0344634,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-009",
+      "seed": 2245439993452982048,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5586,
+        0.2862,
+        0.2814
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.45967,
+        "nominal_shell_thickness_mm": 0.97635,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.56121,
+              1.04135,
+              -2.32898
+            ],
+            "semiaxes_zyx_mm": [
+              0.77493,
+              0.94988,
+              0.77398
+            ],
+            "analytic_equivalent_diameter_mm": 1.65799,
+            "voxel_count": 50
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 63,
+          "incident_photons_per_bin": 23295,
+          "detector_gain_sigma": 0.0014905,
+          "detector_center_offset_mm": -0.0316539,
+          "detector_spacing_mm": 0.2814,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0202431,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-010",
+      "seed": 3892486670269644617,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.6206,
+        0.2758,
+        0.273
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.39059,
+        "nominal_shell_thickness_mm": 0.91929,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              1.09233,
+              0.41183,
+              -3.40161
+            ],
+            "semiaxes_zyx_mm": [
+              1.34561,
+              0.9308,
+              0.91128
+            ],
+            "analytic_equivalent_diameter_mm": 2.09013,
+            "voxel_count": 103
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 68,
+          "incident_photons_per_bin": 16169,
+          "detector_gain_sigma": 0.0011867,
+          "detector_center_offset_mm": 0.0134362,
+          "detector_spacing_mm": 0.273,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0315886,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-011",
+      "seed": 51954669205389429,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6099,
+        0.2653,
+        0.2729
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.56063,
+        "nominal_shell_thickness_mm": 1.04892,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.40709,
+              -2.06388,
+              -2.25841
+            ],
+            "semiaxes_zyx_mm": [
+              0.79033,
+              0.68783,
+              0.67491
+            ],
+            "analytic_equivalent_diameter_mm": 1.43177,
+            "voxel_count": 36
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 76,
+          "incident_photons_per_bin": 23462,
+          "detector_gain_sigma": 0.0019133,
+          "detector_center_offset_mm": -0.0252794,
+          "detector_spacing_mm": 0.2653,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0051581,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-012",
+      "seed": 768320189477342289,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6284,
+        0.2598,
+        0.2578
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.64627,
+        "nominal_shell_thickness_mm": 0.84109,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 76,
+          "incident_photons_per_bin": 15432,
+          "detector_gain_sigma": 0.0022328,
+          "detector_center_offset_mm": -0.0208086,
+          "detector_spacing_mm": 0.2578,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0012506,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-013",
+      "seed": 4540989111152809830,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5004,
+        0.2729,
+        0.2808
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.99044,
+        "nominal_shell_thickness_mm": 0.91708,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -0.0706,
+              2.90551,
+              -0.36578
+            ],
+            "semiaxes_zyx_mm": [
+              0.54571,
+              0.57141,
+              0.4444
+            ],
+            "analytic_equivalent_diameter_mm": 1.03496,
+            "voxel_count": 17
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 75,
+          "incident_photons_per_bin": 14248,
+          "detector_gain_sigma": 0.0025343,
+          "detector_center_offset_mm": -0.0222338,
+          "detector_spacing_mm": 0.2729,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0267511,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-014",
+      "seed": 2159217514545486219,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5766,
+        0.2543,
+        0.2573
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.89633,
+        "nominal_shell_thickness_mm": 0.91549,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.49122,
+              0.28373,
+              3.03438
+            ],
+            "semiaxes_zyx_mm": [
+              0.88931,
+              0.96344,
+              0.8664
+            ],
+            "analytic_equivalent_diameter_mm": 1.8109,
+            "voxel_count": 88
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 69,
+          "incident_photons_per_bin": 18059,
+          "detector_gain_sigma": 0.0015534,
+          "detector_center_offset_mm": 0.0413618,
+          "detector_spacing_mm": 0.2543,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0020177,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-015",
+      "seed": 4363041531264331024,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "void",
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5614,
+        0.2775,
+        0.2798
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.68145,
+        "nominal_shell_thickness_mm": 0.78659,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.7409,
+              2.35788,
+              -2.10219
+            ],
+            "semiaxes_zyx_mm": [
+              0.97565,
+              0.77381,
+              1.02636
+            ],
+            "analytic_equivalent_diameter_mm": 1.83698,
+            "voxel_count": 71
+          },
+          {
+            "id": 2,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              1.67163,
+              -2.41717,
+              1.51215
+            ],
+            "semiaxes_zyx_mm": [
+              0.64957,
+              0.6483,
+              0.46509
+            ],
+            "analytic_equivalent_diameter_mm": 1.16148,
+            "voxel_count": 20
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 69,
+          "incident_photons_per_bin": 19986,
+          "detector_gain_sigma": 0.0036675,
+          "detector_center_offset_mm": 0.0470729,
+          "detector_spacing_mm": 0.2775,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0236028,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-016",
+      "seed": 880570941890286870,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.4824,
+        0.2681,
+        0.2774
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.49739,
+        "nominal_shell_thickness_mm": 0.9647,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 61,
+          "incident_photons_per_bin": 14577,
+          "detector_gain_sigma": 0.0023434,
+          "detector_center_offset_mm": -0.006997,
+          "detector_spacing_mm": 0.2681,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0475514,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-017",
+      "seed": 4199525352097153522,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6023,
+        0.2839,
+        0.2733
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.36949,
+        "nominal_shell_thickness_mm": 1.01032,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.04045,
+              -0.19117,
+              2.71895
+            ],
+            "semiaxes_zyx_mm": [
+              0.74908,
+              0.63956,
+              0.69574
+            ],
+            "analytic_equivalent_diameter_mm": 1.38669,
+            "voxel_count": 28
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 73,
+          "incident_photons_per_bin": 22614,
+          "detector_gain_sigma": 0.002334,
+          "detector_center_offset_mm": 0.0201915,
+          "detector_spacing_mm": 0.2733,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0309216,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-018",
+      "seed": 4337551273066726299,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.4978,
+        0.2789,
+        0.2898
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.75667,
+        "nominal_shell_thickness_mm": 0.94796,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -1.21464,
+              -2.77545,
+              0.18969
+            ],
+            "semiaxes_zyx_mm": [
+              1.22496,
+              0.92677,
+              1.24428
+            ],
+            "analytic_equivalent_diameter_mm": 2.24406,
+            "voxel_count": 154
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 70,
+          "incident_photons_per_bin": 18318,
+          "detector_gain_sigma": 0.0032224,
+          "detector_center_offset_mm": 0.0140999,
+          "detector_spacing_mm": 0.2789,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0441277,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-019",
+      "seed": 3426497965765338942,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.6104,
+        0.2709,
+        0.2555
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.94121,
+        "nominal_shell_thickness_mm": 0.95283,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.50329,
+              -1.24433,
+              -2.09838
+            ],
+            "semiaxes_zyx_mm": [
+              1.122,
+              0.8675,
+              0.80082
+            ],
+            "analytic_equivalent_diameter_mm": 1.84061,
+            "voxel_count": 77
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 67,
+          "incident_photons_per_bin": 15522,
+          "detector_gain_sigma": 0.0019165,
+          "detector_center_offset_mm": -0.0155952,
+          "detector_spacing_mm": 0.2555,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0038512,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-020",
+      "seed": 4548826334768882881,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6342,
+        0.2881,
+        0.2912
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.64982,
+        "nominal_shell_thickness_mm": 0.9552,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 66,
+          "incident_photons_per_bin": 14030,
+          "detector_gain_sigma": 0.0038741,
+          "detector_center_offset_mm": 0.0348221,
+          "detector_spacing_mm": 0.2881,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0349756,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-021",
+      "seed": 920276039067922942,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "circular",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6314,
+        0.2822,
+        0.2803
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.1287,
+        "nominal_shell_thickness_mm": 0.98142,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.40769,
+              2.03218,
+              -1.9497
+            ],
+            "semiaxes_zyx_mm": [
+              0.71231,
+              0.79471,
+              0.69001
+            ],
+            "analytic_equivalent_diameter_mm": 1.46198,
+            "voxel_count": 31
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 67,
+          "incident_photons_per_bin": 24466,
+          "detector_gain_sigma": 0.0037349,
+          "detector_center_offset_mm": -0.0372046,
+          "detector_spacing_mm": 0.2803,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0419056,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-022",
+      "seed": 2252829298516084484,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "tilted",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5675,
+        0.2879,
+        0.2672
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.05535,
+        "nominal_shell_thickness_mm": 0.81721,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.23815,
+              -2.27375,
+              2.06258
+            ],
+            "semiaxes_zyx_mm": [
+              1.04698,
+              0.88289,
+              1.04124
+            ],
+            "analytic_equivalent_diameter_mm": 1.97468,
+            "voxel_count": 92
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 75,
+          "incident_photons_per_bin": 16502,
+          "detector_gain_sigma": 0.0022999,
+          "detector_center_offset_mm": 0.0451255,
+          "detector_spacing_mm": 0.2672,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0214497,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-reference-023",
+      "seed": 2901198167966925959,
+      "split": "test",
+      "regime": "fbp-reference",
+      "geometry": "eccentric",
+      "artifact": "projection-dense",
+      "lesion_kinds": [
+        "layer-offset",
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5887,
+        0.2554,
+        0.2792
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.65172,
+        "nominal_shell_thickness_mm": 0.95789,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.42309,
+              -2.66529,
+              -1.43529
+            ],
+            "semiaxes_zyx_mm": [
+              0.6999,
+              0.73012,
+              0.7109
+            ],
+            "analytic_equivalent_diameter_mm": 1.42706,
+            "voxel_count": 35
+          },
+          {
+            "id": 2,
+            "kind": "void",
+            "center_zyx_mm": [
+              -1.13804,
+              2.42203,
+              1.5035
+            ],
+            "semiaxes_zyx_mm": [
+              1.15985,
+              0.96405,
+              1.29883
+            ],
+            "analytic_equivalent_diameter_mm": 2.26489,
+            "voxel_count": 150
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 61,
+          "incident_photons_per_bin": 20518,
+          "detector_gain_sigma": 0.0011437,
+          "detector_center_offset_mm": -0.008781,
+          "detector_spacing_mm": 0.2554,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0093561,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-000",
+      "seed": 2123616870862203422,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5257,
+        0.2722,
+        0.2575
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.5324,
+        "nominal_shell_thickness_mm": 0.88601,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 37,
+          "incident_photons_per_bin": 5233,
+          "detector_gain_sigma": 0.00414,
+          "detector_center_offset_mm": -0.0830375,
+          "detector_spacing_mm": 0.2575,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0375885,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-001",
+      "seed": 3825090773880546849,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6092,
+        0.2818,
+        0.291
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.99175,
+        "nominal_shell_thickness_mm": 0.8457,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              1.02369,
+              -2.88044,
+              0.42956
+            ],
+            "semiaxes_zyx_mm": [
+              0.69767,
+              0.8027,
+              0.66388
+            ],
+            "analytic_equivalent_diameter_mm": 1.43811,
+            "voxel_count": 31
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 40,
+          "incident_photons_per_bin": 6709,
+          "detector_gain_sigma": 0.0074554,
+          "detector_center_offset_mm": 0.0641304,
+          "detector_spacing_mm": 0.2818,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0731744,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-002",
+      "seed": 1754222865447479330,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.602,
+        0.274,
+        0.2703
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.6278,
+        "nominal_shell_thickness_mm": 0.88013,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -1.48795,
+              2.39441,
+              1.36454
+            ],
+            "semiaxes_zyx_mm": [
+              1.03297,
+              0.87691,
+              0.76293
+            ],
+            "analytic_equivalent_diameter_mm": 1.76823,
+            "voxel_count": 64
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 41,
+          "incident_photons_per_bin": 7094,
+          "detector_gain_sigma": 0.0055399,
+          "detector_center_offset_mm": 0.0866957,
+          "detector_spacing_mm": 0.2703,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0719134,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-003",
+      "seed": 4195058807217016424,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.4926,
+        0.2772,
+        0.2697
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.53886,
+        "nominal_shell_thickness_mm": 0.79668,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              1.49561,
+              2.00961,
+              -1.82161
+            ],
+            "semiaxes_zyx_mm": [
+              1.38918,
+              1.04899,
+              1.32131
+            ],
+            "analytic_equivalent_diameter_mm": 2.48814,
+            "voxel_count": 219
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 44,
+          "incident_photons_per_bin": 4554,
+          "detector_gain_sigma": 0.0067013,
+          "detector_center_offset_mm": -0.0991418,
+          "detector_spacing_mm": 0.2697,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0456739,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-004",
+      "seed": 3142428060274518576,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.6243,
+        0.2877,
+        0.275
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.81272,
+        "nominal_shell_thickness_mm": 0.94608,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 39,
+          "incident_photons_per_bin": 7594,
+          "detector_gain_sigma": 0.0085647,
+          "detector_center_offset_mm": 0.1383253,
+          "detector_spacing_mm": 0.275,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0203053,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-005",
+      "seed": 4090461382530859915,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6113,
+        0.2621,
+        0.2605
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.1989,
+        "nominal_shell_thickness_mm": 0.88591,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.60595,
+              2.93339,
+              0.15329
+            ],
+            "semiaxes_zyx_mm": [
+              1.08584,
+              1.23428,
+              1.28445
+            ],
+            "analytic_equivalent_diameter_mm": 2.39697,
+            "voxel_count": 169
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 43,
+          "incident_photons_per_bin": 7360,
+          "detector_gain_sigma": 0.0072961,
+          "detector_center_offset_mm": -0.1532748,
+          "detector_spacing_mm": 0.2605,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0301163,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-006",
+      "seed": 2989834004283755284,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.4842,
+        0.2716,
+        0.2665
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.4516,
+        "nominal_shell_thickness_mm": 0.83397,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -0.82215,
+              -2.21339,
+              -1.39708
+            ],
+            "semiaxes_zyx_mm": [
+              1.11584,
+              1.10592,
+              1.44119
+            ],
+            "analytic_equivalent_diameter_mm": 2.42314,
+            "voxel_count": 214
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 40,
+          "incident_photons_per_bin": 7080,
+          "detector_gain_sigma": 0.0046552,
+          "detector_center_offset_mm": -0.1453779,
+          "detector_spacing_mm": 0.2665,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0711984,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-007",
+      "seed": 2286053418385201603,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "layer-offset",
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.5689,
+        0.2571,
+        0.276
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.94393,
+        "nominal_shell_thickness_mm": 1.02341,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.62883,
+              2.7792,
+              0.61963
+            ],
+            "semiaxes_zyx_mm": [
+              0.8192,
+              0.84625,
+              0.69176
+            ],
+            "analytic_equivalent_diameter_mm": 1.56547,
+            "voxel_count": 48
+          },
+          {
+            "id": 2,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.64384,
+              -2.73456,
+              -0.34419
+            ],
+            "semiaxes_zyx_mm": [
+              1.20243,
+              1.12779,
+              1.31334
+            ],
+            "analytic_equivalent_diameter_mm": 2.42429,
+            "voxel_count": 190
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 35,
+          "incident_photons_per_bin": 6090,
+          "detector_gain_sigma": 0.0065714,
+          "detector_center_offset_mm": 0.1116473,
+          "detector_spacing_mm": 0.2571,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0227925,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-008",
+      "seed": 2365217680996166166,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5609,
+        0.2539,
+        0.2601
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.76381,
+        "nominal_shell_thickness_mm": 0.81997,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 43,
+          "incident_photons_per_bin": 6842,
+          "detector_gain_sigma": 0.0052382,
+          "detector_center_offset_mm": 0.0684628,
+          "detector_spacing_mm": 0.2539,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0729177,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-009",
+      "seed": 3120314983683856060,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.4897,
+        0.2693,
+        0.2574
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.95641,
+        "nominal_shell_thickness_mm": 0.83302,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.37383,
+              -2.23016,
+              1.80729
+            ],
+            "semiaxes_zyx_mm": [
+              0.74288,
+              0.97687,
+              0.82307
+            ],
+            "analytic_equivalent_diameter_mm": 1.68433,
+            "voxel_count": 70
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 36,
+          "incident_photons_per_bin": 7542,
+          "detector_gain_sigma": 0.0062527,
+          "detector_center_offset_mm": 0.1117948,
+          "detector_spacing_mm": 0.2574,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0824735,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-010",
+      "seed": 290719452150518967,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.532,
+        0.2741,
+        0.2861
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.65511,
+        "nominal_shell_thickness_mm": 0.88419,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -1.49964,
+              -2.37437,
+              -1.00791
+            ],
+            "semiaxes_zyx_mm": [
+              1.14926,
+              1.04775,
+              0.99083
+            ],
+            "analytic_equivalent_diameter_mm": 2.12123,
+            "voxel_count": 120
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 38,
+          "incident_photons_per_bin": 4984,
+          "detector_gain_sigma": 0.0051731,
+          "detector_center_offset_mm": 0.0987881,
+          "detector_spacing_mm": 0.2741,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0641905,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-011",
+      "seed": 3149669832624422187,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.6315,
+        0.2677,
+        0.2569
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.55508,
+        "nominal_shell_thickness_mm": 0.81345,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              1.46281,
+              1.68386,
+              2.16432
+            ],
+            "semiaxes_zyx_mm": [
+              0.83603,
+              1.06639,
+              0.93004
+            ],
+            "analytic_equivalent_diameter_mm": 1.87892,
+            "voxel_count": 82
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 44,
+          "incident_photons_per_bin": 5009,
+          "detector_gain_sigma": 0.006887,
+          "detector_center_offset_mm": -0.1055681,
+          "detector_spacing_mm": 0.2569,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0031361,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-012",
+      "seed": 4586308404758243994,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5985,
+        0.2836,
+        0.2914
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.69026,
+        "nominal_shell_thickness_mm": 0.93445,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 36,
+          "incident_photons_per_bin": 7159,
+          "detector_gain_sigma": 0.0084537,
+          "detector_center_offset_mm": -0.1128708,
+          "detector_spacing_mm": 0.2836,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.053506,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-013",
+      "seed": 232846822074494299,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.4957,
+        0.2845,
+        0.288
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.71236,
+        "nominal_shell_thickness_mm": 1.03918,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.7296,
+              2.72292,
+              0.20632
+            ],
+            "semiaxes_zyx_mm": [
+              0.7224,
+              0.59041,
+              0.78031
+            ],
+            "analytic_equivalent_diameter_mm": 1.386,
+            "voxel_count": 37
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 35,
+          "incident_photons_per_bin": 6165,
+          "detector_gain_sigma": 0.0085196,
+          "detector_center_offset_mm": 0.1534582,
+          "detector_spacing_mm": 0.2845,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0592837,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-014",
+      "seed": 4038554301170926152,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.565,
+        0.2896,
+        0.2896
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.37289,
+        "nominal_shell_thickness_mm": 1.00142,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.99358,
+              1.04982,
+              2.35171
+            ],
+            "semiaxes_zyx_mm": [
+              1.27876,
+              0.85576,
+              1.02262
+            ],
+            "analytic_equivalent_diameter_mm": 2.07642,
+            "voxel_count": 95
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 44,
+          "incident_photons_per_bin": 6274,
+          "detector_gain_sigma": 0.0059306,
+          "detector_center_offset_mm": -0.0708878,
+          "detector_spacing_mm": 0.2896,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0566229,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-015",
+      "seed": 3124748541093644610,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "inclusion",
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5434,
+        0.269,
+        0.2737
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.5325,
+        "nominal_shell_thickness_mm": 0.88171,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              0.56013,
+              0.42214,
+              3.3962
+            ],
+            "semiaxes_zyx_mm": [
+              1.21031,
+              1.02187,
+              1.37301
+            ],
+            "analytic_equivalent_diameter_mm": 2.38608,
+            "voxel_count": 172
+          },
+          {
+            "id": 2,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -0.60435,
+              -0.63569,
+              -2.44523
+            ],
+            "semiaxes_zyx_mm": [
+              0.92833,
+              1.09142,
+              1.23505
+            ],
+            "analytic_equivalent_diameter_mm": 2.15521,
+            "voxel_count": 131
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 44,
+          "incident_photons_per_bin": 6820,
+          "detector_gain_sigma": 0.0059934,
+          "detector_center_offset_mm": -0.1328251,
+          "detector_spacing_mm": 0.269,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0269333,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-016",
+      "seed": 1830503809561195515,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5145,
+        0.2769,
+        0.283
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.28212,
+        "nominal_shell_thickness_mm": 0.80081,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 44,
+          "incident_photons_per_bin": 6231,
+          "detector_gain_sigma": 0.0065409,
+          "detector_center_offset_mm": 0.0485559,
+          "detector_spacing_mm": 0.2769,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0301091,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-017",
+      "seed": 4586231218952290601,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "void"
+      ],
+      "spacing_zyx_mm": [
+        0.4722,
+        0.2684,
+        0.2567
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.50418,
+        "nominal_shell_thickness_mm": 1.04436,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              0.71399,
+              2.786,
+              0.51968
+            ],
+            "semiaxes_zyx_mm": [
+              1.22995,
+              1.03511,
+              1.12639
+            ],
+            "analytic_equivalent_diameter_mm": 2.25537,
+            "voxel_count": 188
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 34,
+          "incident_photons_per_bin": 6333,
+          "detector_gain_sigma": 0.0087517,
+          "detector_center_offset_mm": 0.0591298,
+          "detector_spacing_mm": 0.2567,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0379555,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-018",
+      "seed": 3304865092529936500,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5829,
+        0.2921,
+        0.2838
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.90317,
+        "nominal_shell_thickness_mm": 0.82344,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -0.40188,
+              0.13371,
+              -2.55705
+            ],
+            "semiaxes_zyx_mm": [
+              0.92115,
+              0.805,
+              1.15564
+            ],
+            "analytic_equivalent_diameter_mm": 1.89967,
+            "voxel_count": 77
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 34,
+          "incident_photons_per_bin": 7770,
+          "detector_gain_sigma": 0.0060859,
+          "detector_center_offset_mm": 0.0725238,
+          "detector_spacing_mm": 0.2838,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0762387,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-019",
+      "seed": 4075457367816193402,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.5737,
+        0.276,
+        0.2894
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 12.01414,
+        "nominal_shell_thickness_mm": 0.92164,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              -0.55986,
+              0.2951,
+              2.75511
+            ],
+            "semiaxes_zyx_mm": [
+              0.53839,
+              0.5958,
+              0.57624
+            ],
+            "analytic_equivalent_diameter_mm": 1.13928,
+            "voxel_count": 19
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 41,
+          "incident_photons_per_bin": 7095,
+          "detector_gain_sigma": 0.0086862,
+          "detector_center_offset_mm": -0.0438951,
+          "detector_spacing_mm": 0.276,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0729467,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-020",
+      "seed": 1562891905951654018,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [],
+      "spacing_zyx_mm": [
+        0.5484,
+        0.279,
+        0.2688
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.83089,
+        "nominal_shell_thickness_mm": 0.81943,
+        "lesions": [],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 41,
+          "incident_photons_per_bin": 5743,
+          "detector_gain_sigma": 0.0071494,
+          "detector_center_offset_mm": 0.06407,
+          "detector_spacing_mm": 0.2688,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0315705,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-021",
+      "seed": 4120841737206143882,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "circular",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.6337,
+        0.2823,
+        0.2745
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.82664,
+        "nominal_shell_thickness_mm": 0.94721,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -1.64774,
+              1.32197,
+              2.33413
+            ],
+            "semiaxes_zyx_mm": [
+              1.30071,
+              0.99967,
+              1.14248
+            ],
+            "analytic_equivalent_diameter_mm": 2.28206,
+            "voxel_count": 124
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 43,
+          "incident_photons_per_bin": 7003,
+          "detector_gain_sigma": 0.0063406,
+          "detector_center_offset_mm": 0.1226125,
+          "detector_spacing_mm": 0.2745,
+          "detector_bins": 81,
+          "angle_offset_rad": 0.0200546,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-022",
+      "seed": 4024766418049944592,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "tilted",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "layer-offset"
+      ],
+      "spacing_zyx_mm": [
+        0.6391,
+        0.2692,
+        0.2874
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.48445,
+        "nominal_shell_thickness_mm": 1.04724,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "layer-offset",
+            "center_zyx_mm": [
+              0.21273,
+              -1.29127,
+              2.50465
+            ],
+            "semiaxes_zyx_mm": [
+              0.91921,
+              1.15157,
+              0.82915
+            ],
+            "analytic_equivalent_diameter_mm": 1.91489,
+            "voxel_count": 76
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 42,
+          "incident_photons_per_bin": 4570,
+          "detector_gain_sigma": 0.0071376,
+          "detector_center_offset_mm": -0.0602679,
+          "detector_spacing_mm": 0.2692,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0695122,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    },
+    {
+      "id": "p2-test-fbp-low-dose-023",
+      "seed": 3668878757963816876,
+      "split": "test",
+      "regime": "fbp-low-dose",
+      "geometry": "eccentric",
+      "artifact": "projection-sparse",
+      "lesion_kinds": [
+        "void",
+        "inclusion"
+      ],
+      "spacing_zyx_mm": [
+        0.5488,
+        0.2558,
+        0.2685
+      ],
+      "truth": {
+        "outer_equivalent_diameter_mm": 11.74944,
+        "nominal_shell_thickness_mm": 0.95595,
+        "lesions": [
+          {
+            "id": 1,
+            "kind": "void",
+            "center_zyx_mm": [
+              -0.81245,
+              2.25141,
+              -0.911
+            ],
+            "semiaxes_zyx_mm": [
+              1.14987,
+              0.79673,
+              0.97298
+            ],
+            "analytic_equivalent_diameter_mm": 1.9248,
+            "voxel_count": 96
+          },
+          {
+            "id": 2,
+            "kind": "inclusion",
+            "center_zyx_mm": [
+              -0.5369,
+              -2.57989,
+              1.37994
+            ],
+            "semiaxes_zyx_mm": [
+              1.0866,
+              0.93014,
+              1.02592
+            ],
+            "analytic_equivalent_diameter_mm": 2.0243,
+            "voxel_count": 119
+          }
+        ],
+        "artifact": {
+          "model": "beer-lambert-poisson-parallel-beam-fbp",
+          "projection_views": 40,
+          "incident_photons_per_bin": 4865,
+          "detector_gain_sigma": 0.0062335,
+          "detector_center_offset_mm": -0.0629501,
+          "detector_spacing_mm": 0.2558,
+          "detector_bins": 83,
+          "angle_offset_rad": 0.0508824,
+          "reconstruction_filter_mm": 0.1
+        }
+      }
+    }
+  ]
+}

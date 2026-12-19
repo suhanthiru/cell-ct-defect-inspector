@@ -1,0 +1,84 @@
+{
+  "profile": "study",
+  "dataset_seed": 43117,
+  "torch_seed": 81343,
+  "threads": 2,
+  "epochs": 14,
+  "training_volumes": 120,
+  "validation_volumes": 32,
+  "samples_per_volume_per_epoch": 6,
+  "parameters": 13809,
+  "best_validation_dice": 0.8535121779032827,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.2768053690592447,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1547684768835704,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.096177452802658,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 4,
+      "loss": 1.013181988398234,
+      "validation_dice": 0.5928133796986256
+    },
+    {
+      "epoch": 5,
+      "loss": 0.8035157759984334,
+      "validation_dice": 0.5211691381904148
+    },
+    {
+      "epoch": 6,
+      "loss": 0.5512677152951558,
+      "validation_dice": 0.6076734272057873
+    },
+    {
+      "epoch": 7,
+      "loss": 0.418048940350612,
+      "validation_dice": 0.6417849898580121
+    },
+    {
+      "epoch": 8,
+      "loss": 0.300373313203454,
+      "validation_dice": 0.6800573888091822
+    },
+    {
+      "epoch": 9,
+      "loss": 0.30715732847650845,
+      "validation_dice": 0.7072763177882424
+    },
+    {
+      "epoch": 10,
+      "loss": 0.25515608862042427,
+      "validation_dice": 0.7160966981132075
+    },
+    {
+      "epoch": 11,
+      "loss": 0.19513764058550198,
+      "validation_dice": 0.7792923878082402
+    },
+    {
+      "epoch": 12,
+      "loss": 0.18269981729487578,
+      "validation_dice": 0.8328748280605227
+    },
+    {
+      "epoch": 13,
+      "loss": 0.18856064726909003,
+      "validation_dice": 0.8225549538069449
+    },
+    {
+      "epoch": 14,
+      "loss": 0.17238934487104415,
+      "validation_dice": 0.8535121779032827
+    }
+  ]
+}

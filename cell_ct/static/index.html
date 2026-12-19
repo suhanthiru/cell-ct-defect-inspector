@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cell CT Inspector</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/inspector.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <h1>Cell CT Inspector</h1>
+    </div>
+    <span class="source">Synthetic CT volumes</span>
+  </header>
+
+  <main>
+    <div class="controls">
+      <div class="select-field">
+        <label for="fixture">Fixture</label>
+        <select id="fixture"></select>
+      </div>
+      <div class="select-field method">
+        <label for="method">Detector</label>
+        <select id="method">
+          <option value="unet">2.5D U-Net</option>
+          <option value="classical">Classical · FP constrained</option>
+          <option value="classical-recall">Classical · max recall</option>
+        </select>
+      </div>
+      <div class="upload">
+        <label for="upload">Import NPZ</label>
+        <input id="upload" type="file" accept=".npz" aria-describedby="upload-help">
+        <span id="upload-help">Normalized image and spacing</span>
+      </div>
+    </div>
+    <p id="error" role="alert" hidden></p>
+
+    <div class="workspace">
+      <section class="viewer" aria-labelledby="viewer-title">
+        <header class="viewer-controls">
+          <div>
+            <h2 id="viewer-title">Scan viewer</h2>
+            <span id="scan-spacing">Loading fixture</span>
+          </div>
+          <div class="select-field plane">
+            <label for="axis">Plane</label>
+            <select id="axis">
+              <option value="axial">Axial</option>
+              <option value="coronal">Coronal</option>
+              <option value="sagittal">Sagittal</option>
+            </select>
+          </div>
+        </header>
+        <div class="images">
+          <figure>
+            <figcaption>Source</figcaption>
+            <img id="source-image" alt="Source scan slice">
+          </figure>
+          <figure>
+            <figcaption>
+              <label class="screen-reader" for="overlay">Overlay</label>
+              <select id="overlay">
+                <option value="prediction">Predicted indications</option>
+                <option value="truth">Synthetic reference</option>
+              </select>
+            </figcaption>
+            <img id="overlay-image" alt="Scan slice with selected overlay">
+          </figure>
+        </div>
+        <div class="slice-control">
+          <label for="slice">Slice</label>
+          <input id="slice" type="range" min="0" max="0" value="0">
+          <output id="slice-number" for="slice">–</output>
+        </div>
+      </section>
+
+      <aside class="results" aria-label="Inspection report">
+        <header class="results-top">
+          <h2>Inspection report</h2>
+          <div id="decision" class="decision" aria-live="polite">Loading</div>
+        </header>
+        <section class="results-section">
+          <h3>Acquisition</h3>
+          <dl id="quality" class="metrics"></dl>
+          <p id="quality-message" class="note" hidden></p>
+        </section>
+        <section class="results-section">
+          <h3>Can dimensions</h3>
+          <dl id="measurement" class="metrics"></dl>
+          <p id="measurement-note" class="note" hidden>No measurements issued for this scan.</p>
+        </section>
+        <section class="results-section">
+          <h3>Indications</h3>
+          <div id="indications"></div>
+          <p id="reference" class="note"></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

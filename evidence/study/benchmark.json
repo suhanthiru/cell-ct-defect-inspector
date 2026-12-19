@@ -1,0 +1,2034 @@
+{
+  "profile": "study",
+  "dataset_seed": 43117,
+  "checkpoint_sha256": "84004675027bbb296242728ba40804d051e2c00a7555d67ac3ecf2a1e6be273e",
+  "machine": {
+    "hardware": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch_threads": 2
+  },
+  "matching": {
+    "rule": "max-cardinality one-to-one 3D IoU",
+    "minimum_iou": 0.1
+  },
+  "timing": "One warm pass over validation; wall time per test volume from detector to labels",
+  "metrology": [
+    {
+      "id": "test-reference-000",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02402,
+        "shell_air_contrast": 1.2042,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.12833309173584,
+        "radial_shell_thickness_mm": 1.0437250137329102,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.022496908264159288,
+      "shell_absolute_error_mm": 0.02020501373291017
+    },
+    {
+      "id": "test-reference-001",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03317,
+        "shell_air_contrast": 1.21663,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.201902389526367,
+        "radial_shell_thickness_mm": 0.8728129863739014,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.019662389526367008,
+      "shell_absolute_error_mm": 0.013172986373901407
+    },
+    {
+      "id": "test-reference-002",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04235,
+        "shell_air_contrast": 1.22169,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.034164428710938,
+        "radial_shell_thickness_mm": 0.9585154056549072,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.006065571289061822,
+      "shell_absolute_error_mm": 0.01462540565490722
+    },
+    {
+      "id": "test-reference-003",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.039,
+        "shell_air_contrast": 1.21456,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.545609474182129,
+        "radial_shell_thickness_mm": 0.8658978939056396,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.000259474182129793,
+      "shell_absolute_error_mm": 0.01934210609436038
+    },
+    {
+      "id": "test-reference-004",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02359,
+        "shell_air_contrast": 1.21053,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.06747055053711,
+        "radial_shell_thickness_mm": 0.9797580242156982,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.010080550537109545,
+      "shell_absolute_error_mm": 0.005738024215698245
+    },
+    {
+      "id": "test-reference-005",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02951,
+        "shell_air_contrast": 1.1892,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.274340629577637,
+        "radial_shell_thickness_mm": 1.0147087574005127,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.012849370422364004,
+      "shell_absolute_error_mm": 0.005418757400512675
+    },
+    {
+      "id": "test-reference-006",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0341,
+        "shell_air_contrast": 1.2083,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.0862455368042,
+        "radial_shell_thickness_mm": 0.9300909042358398,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.014685536804199373,
+      "shell_absolute_error_mm": 0.0019590957641602014
+    },
+    {
+      "id": "test-reference-007",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02014,
+        "shell_air_contrast": 1.1898,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.651622772216797,
+        "radial_shell_thickness_mm": 0.850332498550415,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.002342772216797684,
+      "shell_absolute_error_mm": 0.004087501449584918
+    },
+    {
+      "id": "test-reference-008",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04471,
+        "shell_air_contrast": 1.23701,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.429163932800293,
+        "radial_shell_thickness_mm": 0.902947187423706,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.021746067199707397,
+      "shell_absolute_error_mm": 0.005967187423706055
+    },
+    {
+      "id": "test-reference-009",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03292,
+        "shell_air_contrast": 1.19449,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.124244689941406,
+        "radial_shell_thickness_mm": 1.0178067684173584,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.005424689941406768,
+      "shell_absolute_error_mm": 0.01937676841735836
+    },
+    {
+      "id": "test-reference-010",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03364,
+        "shell_air_contrast": 1.20621,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.55383014678955,
+        "radial_shell_thickness_mm": 1.0328223705291748,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.003989853210448757,
+      "shell_absolute_error_mm": 0.0012223705291747322
+    },
+    {
+      "id": "test-reference-011",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04154,
+        "shell_air_contrast": 1.19734,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.026399612426758,
+        "radial_shell_thickness_mm": 0.8921859264373779,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.00659038757324204,
+      "shell_absolute_error_mm": 0.03192407356262206
+    },
+    {
+      "id": "test-reference-012",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0225,
+        "shell_air_contrast": 1.18869,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.914573669433594,
+        "radial_shell_thickness_mm": 0.9534318447113037,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0056963305664066155,
+      "shell_absolute_error_mm": 0.004471844711303685
+    },
+    {
+      "id": "test-reference-013",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02653,
+        "shell_air_contrast": 1.1969,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.447000503540039,
+        "radial_shell_thickness_mm": 1.0048410892486572,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0035505035400387186,
+      "shell_absolute_error_mm": 0.004148910751342827
+    },
+    {
+      "id": "test-reference-014",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04544,
+        "shell_air_contrast": 1.22246,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.09976863861084,
+        "radial_shell_thickness_mm": 0.9671385288238525,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.007138638610840076,
+      "shell_absolute_error_mm": 0.015221471176147472
+    },
+    {
+      "id": "test-reference-015",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03938,
+        "shell_air_contrast": 1.20998,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.999361991882324,
+        "radial_shell_thickness_mm": 0.8394734859466553,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.016358008117675737,
+      "shell_absolute_error_mm": 0.020146514053344777
+    },
+    {
+      "id": "test-reference-016",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03548,
+        "shell_air_contrast": 1.19445,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.388216018676758,
+        "radial_shell_thickness_mm": 0.9192559719085693,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.021133981323242068,
+      "shell_absolute_error_mm": 0.03013402809143062
+    },
+    {
+      "id": "test-reference-017",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04322,
+        "shell_air_contrast": 1.1995,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.529152870178223,
+        "radial_shell_thickness_mm": 0.8041954040527344,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.020867129821777297,
+      "shell_absolute_error_mm": 0.019235404052734384
+    },
+    {
+      "id": "test-reference-018",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03571,
+        "shell_air_contrast": 1.19539,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.846755027770996,
+        "radial_shell_thickness_mm": 0.9156398773193359,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.016215027770996926,
+      "shell_absolute_error_mm": 0.004940122680664016
+    },
+    {
+      "id": "test-reference-019",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0271,
+        "shell_air_contrast": 1.17206,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.586484909057617,
+        "radial_shell_thickness_mm": 0.9690067768096924,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.03919509094238194,
+      "shell_absolute_error_mm": 0.002903223190307669
+    },
+    {
+      "id": "test-reference-020",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02821,
+        "shell_air_contrast": 1.19524,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.454440116882324,
+        "radial_shell_thickness_mm": 1.0576603412628174,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.00043011688232397205,
+      "shell_absolute_error_mm": 0.02398034126281745
+    },
+    {
+      "id": "test-reference-021",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02163,
+        "shell_air_contrast": 1.16429,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.685967445373535,
+        "radial_shell_thickness_mm": 0.7709794044494629,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.007057445373535032,
+      "shell_absolute_error_mm": 0.010500595550537062
+    },
+    {
+      "id": "test-reference-022",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03714,
+        "shell_air_contrast": 1.21337,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.362014770507812,
+        "radial_shell_thickness_mm": 1.0629875659942627,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.012335229492187239,
+      "shell_absolute_error_mm": 0.03119756599426271
+    },
+    {
+      "id": "test-reference-023",
+      "regime": "reference",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02801,
+        "shell_air_contrast": 1.21282,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.270988464355469,
+        "radial_shell_thickness_mm": 1.0377001762390137,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009088464355468062,
+      "shell_absolute_error_mm": 0.0006598237609862778
+    },
+    {
+      "id": "test-geometry-shift-000",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04005,
+        "shell_air_contrast": 1.19951,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.171927452087402,
+        "radial_shell_thickness_mm": 0.806166410446167,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0032474520874021806,
+      "shell_absolute_error_mm": 0.0014664104461670213
+    },
+    {
+      "id": "test-geometry-shift-001",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03528,
+        "shell_air_contrast": 1.20923,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.430719375610352,
+        "radial_shell_thickness_mm": 0.9549398422241211,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009479375610352392,
+      "shell_absolute_error_mm": 0.014849842224121113
+    },
+    {
+      "id": "test-geometry-shift-002",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04501,
+        "shell_air_contrast": 1.20465,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.285279273986816,
+        "radial_shell_thickness_mm": 1.0692813396453857,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.011829273986815991,
+      "shell_absolute_error_mm": 0.020461339645385657
+    },
+    {
+      "id": "test-geometry-shift-003",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04321,
+        "shell_air_contrast": 1.20091,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.733733177185059,
+        "radial_shell_thickness_mm": 0.9519407749176025,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.010366822814940946,
+      "shell_absolute_error_mm": 0.0188407749176025
+    },
+    {
+      "id": "test-geometry-shift-004",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04319,
+        "shell_air_contrast": 1.19598,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.515938758850098,
+        "radial_shell_thickness_mm": 0.902928352355957,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.030691241149902737,
+      "shell_absolute_error_mm": 0.028191647644042916
+    },
+    {
+      "id": "test-geometry-shift-005",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03341,
+        "shell_air_contrast": 1.19605,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.484877586364746,
+        "radial_shell_thickness_mm": 0.9882826805114746,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009212413635253824,
+      "shell_absolute_error_mm": 0.004972680511474592
+    },
+    {
+      "id": "test-geometry-shift-006",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03802,
+        "shell_air_contrast": 1.21328,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.557196617126465,
+        "radial_shell_thickness_mm": 1.0242633819580078,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0040566171264639905,
+      "shell_absolute_error_mm": 0.02790338195800779
+    },
+    {
+      "id": "test-geometry-shift-007",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03637,
+        "shell_air_contrast": 1.21012,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.03013801574707,
+        "radial_shell_thickness_mm": 1.0250990390777588,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.01215801574707065,
+      "shell_absolute_error_mm": 0.021780960922241244
+    },
+    {
+      "id": "test-geometry-shift-008",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04594,
+        "shell_air_contrast": 1.19828,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.356101036071777,
+        "radial_shell_thickness_mm": 0.852877140045166,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.008211036071777755,
+      "shell_absolute_error_mm": 0.004432859954834001
+    },
+    {
+      "id": "test-geometry-shift-009",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02245,
+        "shell_air_contrast": 1.20223,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.977327346801758,
+        "radial_shell_thickness_mm": 0.9619529247283936,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.014312653198242486,
+      "shell_absolute_error_mm": 0.0097329247283936
+    },
+    {
+      "id": "test-geometry-shift-010",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04231,
+        "shell_air_contrast": 1.2037,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.990862846374512,
+        "radial_shell_thickness_mm": 0.7933595180511475,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.018072846374511897,
+      "shell_absolute_error_mm": 0.018830481948852507
+    },
+    {
+      "id": "test-geometry-shift-011",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03628,
+        "shell_air_contrast": 1.21037,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.374165534973145,
+        "radial_shell_thickness_mm": 0.822223424911499,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0013844650268559633,
+      "shell_absolute_error_mm": 0.03168657508850092
+    },
+    {
+      "id": "test-geometry-shift-012",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03847,
+        "shell_air_contrast": 1.20396,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.371051788330078,
+        "radial_shell_thickness_mm": 0.9799420833587646,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0008482116699219944,
+      "shell_absolute_error_mm": 0.0038920833587646753
+    },
+    {
+      "id": "test-geometry-shift-013",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03515,
+        "shell_air_contrast": 1.20673,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.676533699035645,
+        "radial_shell_thickness_mm": 0.9502763748168945,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0031436990356450423,
+      "shell_absolute_error_mm": 0.0026536251831055235
+    },
+    {
+      "id": "test-geometry-shift-014",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03977,
+        "shell_air_contrast": 1.21668,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.696748733520508,
+        "radial_shell_thickness_mm": 1.0162761211395264,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.006661266479492056,
+      "shell_absolute_error_mm": 0.013483878860473641
+    },
+    {
+      "id": "test-geometry-shift-015",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04125,
+        "shell_air_contrast": 1.21321,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.53731918334961,
+        "radial_shell_thickness_mm": 0.9505753517150879,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0179608166503904,
+      "shell_absolute_error_mm": 0.01650464828491216
+    },
+    {
+      "id": "test-geometry-shift-016",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02672,
+        "shell_air_contrast": 1.17767,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.169262886047363,
+        "radial_shell_thickness_mm": 0.8057637214660645,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.02767711395263639,
+      "shell_absolute_error_mm": 0.025573721466064403
+    },
+    {
+      "id": "test-geometry-shift-017",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03906,
+        "shell_air_contrast": 1.2057,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.871624946594238,
+        "radial_shell_thickness_mm": 0.8141582012176514,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.004605053405761339,
+      "shell_absolute_error_mm": 0.002998201217651375
+    },
+    {
+      "id": "test-geometry-shift-018",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.039,
+        "shell_air_contrast": 1.19877,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.413313865661621,
+        "radial_shell_thickness_mm": 1.0223937034606934,
+        "valid_rays": 131,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.15249386566162038,
+      "shell_absolute_error_mm": 0.013723703460693404
+    },
+    {
+      "id": "test-geometry-shift-019",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03212,
+        "shell_air_contrast": 1.19593,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.878252029418945,
+        "radial_shell_thickness_mm": 0.8551757335662842,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.025472029418946107,
+      "shell_absolute_error_mm": 0.04216573356628417
+    },
+    {
+      "id": "test-geometry-shift-020",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02762,
+        "shell_air_contrast": 1.18299,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.514455795288086,
+        "radial_shell_thickness_mm": 0.8003602027893066,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009765795288085855,
+      "shell_absolute_error_mm": 0.018040202789306625
+    },
+    {
+      "id": "test-geometry-shift-021",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.02078,
+        "shell_air_contrast": 1.19502,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.802359580993652,
+        "radial_shell_thickness_mm": 0.9868979454040527,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.004710419006347166,
+      "shell_absolute_error_mm": 0.021172054595947287
+    },
+    {
+      "id": "test-geometry-shift-022",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03351,
+        "shell_air_contrast": 1.20641,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.123199462890625,
+        "radial_shell_thickness_mm": 1.0241479873657227,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.00519053710937456,
+      "shell_absolute_error_mm": 0.00018798736572267494
+    },
+    {
+      "id": "test-geometry-shift-023",
+      "regime": "geometry-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.03055,
+        "shell_air_contrast": 1.1704,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.485564231872559,
+        "radial_shell_thickness_mm": 0.8547670841217041,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.006475768127440773,
+      "shell_absolute_error_mm": 0.016407084121704107
+    },
+    {
+      "id": "test-artifact-shift-000",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05898,
+        "shell_air_contrast": 1.22072,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.99135684967041,
+        "radial_shell_thickness_mm": 1.072652816772461,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.022576849670409516,
+      "shell_absolute_error_mm": 0.028382816772460906
+    },
+    {
+      "id": "test-artifact-shift-001",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05013,
+        "shell_air_contrast": 1.16156,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.149175643920898,
+        "radial_shell_thickness_mm": 0.8541123867034912,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.005124356079100778,
+      "shell_absolute_error_mm": 0.008292386703491195
+    },
+    {
+      "id": "test-artifact-shift-002",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04635,
+        "shell_air_contrast": 1.17169,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.049491882324219,
+        "radial_shell_thickness_mm": 0.891845703125,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.010958117675780699,
+      "shell_absolute_error_mm": 0.01513570312500001
+    },
+    {
+      "id": "test-artifact-shift-003",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06109,
+        "shell_air_contrast": 1.17423,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.017876625061035,
+        "radial_shell_thickness_mm": 0.8651196956634521,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.01640662506103574,
+      "shell_absolute_error_mm": 0.009519695663452121
+    },
+    {
+      "id": "test-artifact-shift-004",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05375,
+        "shell_air_contrast": 1.11216,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.045507431030273,
+        "radial_shell_thickness_mm": 0.8245668411254883,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.024752568969725885,
+      "shell_absolute_error_mm": 0.00678684112548833
+    },
+    {
+      "id": "test-artifact-shift-005",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05195,
+        "shell_air_contrast": 1.19133,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.63021469116211,
+        "radial_shell_thickness_mm": 1.0505318641662598,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.023254691162108543,
+      "shell_absolute_error_mm": 0.017371864166259687
+    },
+    {
+      "id": "test-artifact-shift-006",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06635,
+        "shell_air_contrast": 1.12376,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.890067100524902,
+        "radial_shell_thickness_mm": 0.8558163642883301,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.011722899475097748,
+      "shell_absolute_error_mm": 0.0431163642883301
+    },
+    {
+      "id": "test-artifact-shift-007",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05267,
+        "shell_air_contrast": 1.21383,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.55551528930664,
+        "radial_shell_thickness_mm": 1.1091952323913574,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.003154710693358709,
+      "shell_absolute_error_mm": 0.06255523239135741
+    },
+    {
+      "id": "test-artifact-shift-008",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06038,
+        "shell_air_contrast": 1.08968,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.716304779052734,
+        "radial_shell_thickness_mm": 0.7678782939910889,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009275220947266405,
+      "shell_absolute_error_mm": 0.035991706008911106
+    },
+    {
+      "id": "test-artifact-shift-009",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04566,
+        "shell_air_contrast": 1.18908,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.10280990600586,
+        "radial_shell_thickness_mm": 0.8235073089599609,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.010029906005859957,
+      "shell_absolute_error_mm": 0.00803730895996091
+    },
+    {
+      "id": "test-artifact-shift-010",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05049,
+        "shell_air_contrast": 1.1072,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.58966064453125,
+        "radial_shell_thickness_mm": 0.8588511943817139,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.03760064453124912,
+      "shell_absolute_error_mm": 0.014301194381713844
+    },
+    {
+      "id": "test-artifact-shift-011",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06002,
+        "shell_air_contrast": 1.13694,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.434561729431152,
+        "radial_shell_thickness_mm": 0.8151772022247314,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009631729431152536,
+      "shell_absolute_error_mm": 0.03065720222473145
+    },
+    {
+      "id": "test-artifact-shift-012",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0557,
+        "shell_air_contrast": 1.16238,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.359662055969238,
+        "radial_shell_thickness_mm": 0.9719078540802002,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.011467944030762567,
+      "shell_absolute_error_mm": 0.018532145919799792
+    },
+    {
+      "id": "test-artifact-shift-013",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05748,
+        "shell_air_contrast": 1.08144,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.776773452758789,
+        "radial_shell_thickness_mm": 0.8506121635437012,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.06021654724121106,
+      "shell_absolute_error_mm": 0.02483783645629878
+    },
+    {
+      "id": "test-artifact-shift-014",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05979,
+        "shell_air_contrast": 1.15872,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.379677772521973,
+        "radial_shell_thickness_mm": 0.9603943824768066,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.02638222747802743,
+      "shell_absolute_error_mm": 0.034494382476806695
+    },
+    {
+      "id": "test-artifact-shift-015",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06002,
+        "shell_air_contrast": 1.16465,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.364222526550293,
+        "radial_shell_thickness_mm": 0.9672362804412842,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.00027747344970663335,
+      "shell_absolute_error_mm": 0.01536371955871585
+    },
+    {
+      "id": "test-artifact-shift-016",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05763,
+        "shell_air_contrast": 1.17267,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.442288398742676,
+        "radial_shell_thickness_mm": 1.0280425548553467,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.007398398742676449,
+      "shell_absolute_error_mm": 0.007147445144653375
+    },
+    {
+      "id": "test-artifact-shift-017",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05166,
+        "shell_air_contrast": 1.15724,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.354854583740234,
+        "radial_shell_thickness_mm": 0.8874752521514893,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.018745416259765335,
+      "shell_absolute_error_mm": 0.004564747848510797
+    },
+    {
+      "id": "test-artifact-shift-018",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0518,
+        "shell_air_contrast": 1.13093,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.355939865112305,
+        "radial_shell_thickness_mm": 0.7658934593200684,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0005801348876950385,
+      "shell_absolute_error_mm": 0.016076540679931695
+    },
+    {
+      "id": "test-artifact-shift-019",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05104,
+        "shell_air_contrast": 1.14991,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.333514213562012,
+        "radial_shell_thickness_mm": 0.8119821548461914,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.003375786437988637,
+      "shell_absolute_error_mm": 0.006467845153808605
+    },
+    {
+      "id": "test-artifact-shift-020",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05436,
+        "shell_air_contrast": 1.12569,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.625077247619629,
+        "radial_shell_thickness_mm": 0.8984129428863525,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.012272752380370733,
+      "shell_absolute_error_mm": 0.037097057113647414
+    },
+    {
+      "id": "test-artifact-shift-021",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05787,
+        "shell_air_contrast": 1.17322,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.310746192932129,
+        "radial_shell_thickness_mm": 1.0439178943634033,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.01560380706787079,
+      "shell_absolute_error_mm": 0.030067894363403402
+    },
+    {
+      "id": "test-artifact-shift-022",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04472,
+        "shell_air_contrast": 1.16213,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.425704002380371,
+        "radial_shell_thickness_mm": 0.9462189674377441,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.003024002380371371,
+      "shell_absolute_error_mm": 0.017021032562255844
+    },
+    {
+      "id": "test-artifact-shift-023",
+      "regime": "artifact-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05501,
+        "shell_air_contrast": 1.11313,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.585762023925781,
+        "radial_shell_thickness_mm": 0.7884540557861328,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.01712797607421912,
+      "shell_absolute_error_mm": 0.004514055786132842
+    },
+    {
+      "id": "test-combined-shift-000",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05668,
+        "shell_air_contrast": 1.1541,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.543777465820312,
+        "radial_shell_thickness_mm": 0.9760723114013672,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.014797465820311828,
+      "shell_absolute_error_mm": 0.008832311401367199
+    },
+    {
+      "id": "test-combined-shift-001",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04675,
+        "shell_air_contrast": 1.12591,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.290061950683594,
+        "radial_shell_thickness_mm": 0.9624319076538086,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0076780493164054775,
+      "shell_absolute_error_mm": 0.015791907653808557
+    },
+    {
+      "id": "test-combined-shift-002",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06813,
+        "shell_air_contrast": 1.19099,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.561199188232422,
+        "radial_shell_thickness_mm": 0.8897757530212402,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.010659188232422068,
+      "shell_absolute_error_mm": 0.019705753021240224
+    },
+    {
+      "id": "test-combined-shift-003",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05351,
+        "shell_air_contrast": 1.19058,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.298335075378418,
+        "radial_shell_thickness_mm": 1.0065333843231201,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.01105492462158253,
+      "shell_absolute_error_mm": 0.06101338432312009
+    },
+    {
+      "id": "test-combined-shift-004",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06396,
+        "shell_air_contrast": 1.15367,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.528081893920898,
+        "radial_shell_thickness_mm": 0.9528999328613281,
+        "valid_rays": 127,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.23967189392089772,
+      "shell_absolute_error_mm": 0.0370199328613281
+    },
+    {
+      "id": "test-combined-shift-005",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04972,
+        "shell_air_contrast": 1.16821,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.54843521118164,
+        "radial_shell_thickness_mm": 0.8761932849884033,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.004164788818359355,
+      "shell_absolute_error_mm": 0.04181328498840331
+    },
+    {
+      "id": "test-combined-shift-006",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04819,
+        "shell_air_contrast": 1.16817,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.75611400604248,
+        "radial_shell_thickness_mm": 0.8530361652374268,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.026435993957520054,
+      "shell_absolute_error_mm": 0.012043834762573202
+    },
+    {
+      "id": "test-combined-shift-007",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05882,
+        "shell_air_contrast": 1.19314,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.570239067077637,
+        "radial_shell_thickness_mm": 0.9010391235351562,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.005549067077636138,
+      "shell_absolute_error_mm": 0.04691912353515626
+    },
+    {
+      "id": "test-combined-shift-008",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06172,
+        "shell_air_contrast": 1.15565,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 12.172221183776855,
+        "radial_shell_thickness_mm": 0.9075090885162354,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.004108816223144629,
+      "shell_absolute_error_mm": 0.0038290885162353128
+    },
+    {
+      "id": "test-combined-shift-009",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05174,
+        "shell_air_contrast": 1.19828,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.78934097290039,
+        "radial_shell_thickness_mm": 1.0161309242248535,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.024300972900389795,
+      "shell_absolute_error_mm": 0.02529092422485346
+    },
+    {
+      "id": "test-combined-shift-010",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06315,
+        "shell_air_contrast": 1.14841,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.471251487731934,
+        "radial_shell_thickness_mm": 0.8246486186981201,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.01130851226806584,
+      "shell_absolute_error_mm": 0.017578618698120163
+    },
+    {
+      "id": "test-combined-shift-011",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0524,
+        "shell_air_contrast": 1.17122,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.78999137878418,
+        "radial_shell_thickness_mm": 1.0011985301971436,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.008458621215821083,
+      "shell_absolute_error_mm": 0.02239853019714355
+    },
+    {
+      "id": "test-combined-shift-012",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05516,
+        "shell_air_contrast": 1.19199,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.284031867980957,
+        "radial_shell_thickness_mm": 1.0040831565856934,
+        "valid_rays": 142,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.006221867980956475,
+      "shell_absolute_error_mm": 0.04652315658569339
+    },
+    {
+      "id": "test-combined-shift-013",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05059,
+        "shell_air_contrast": 1.11887,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.982307434082031,
+        "radial_shell_thickness_mm": 0.8909258842468262,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.02259256591796799,
+      "shell_absolute_error_mm": 0.025384115753173786
+    },
+    {
+      "id": "test-combined-shift-014",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06308,
+        "shell_air_contrast": 1.18157,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.796557426452637,
+        "radial_shell_thickness_mm": 1.0243074893951416,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.020282573547362404,
+      "shell_absolute_error_mm": 0.003982510604858325
+    },
+    {
+      "id": "test-combined-shift-015",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05296,
+        "shell_air_contrast": 1.16708,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.830414772033691,
+        "radial_shell_thickness_mm": 0.9157686233520508,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.0030652279663083704,
+      "shell_absolute_error_mm": 0.018578623352050738
+    },
+    {
+      "id": "test-combined-shift-016",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06729,
+        "shell_air_contrast": 1.14224,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.493240356445312,
+        "radial_shell_thickness_mm": 0.8606672286987305,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.00035035644531333787,
+      "shell_absolute_error_mm": 0.002402771301269535
+    },
+    {
+      "id": "test-combined-shift-017",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0542,
+        "shell_air_contrast": 1.14684,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.480133056640625,
+        "radial_shell_thickness_mm": 0.9422745704650879,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.03857694335937545,
+      "shell_absolute_error_mm": 0.004285429534912066
+    },
+    {
+      "id": "test-combined-shift-018",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05491,
+        "shell_air_contrast": 1.11809,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.576662063598633,
+        "radial_shell_thickness_mm": 0.8086049556732178,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.036237936401366966,
+      "shell_absolute_error_mm": 0.006045044326782212
+    },
+    {
+      "id": "test-combined-shift-019",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.04479,
+        "shell_air_contrast": 1.13558,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.783935546875,
+        "radial_shell_thickness_mm": 0.8222041130065918,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.009934453125000076,
+      "shell_absolute_error_mm": 0.02788411300659177
+    },
+    {
+      "id": "test-combined-shift-020",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.06209,
+        "shell_air_contrast": 1.20264,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.654500961303711,
+        "radial_shell_thickness_mm": 0.9674084186553955,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.007020961303711104,
+      "shell_absolute_error_mm": 0.01809841865539552
+    },
+    {
+      "id": "test-combined-shift-021",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.0481,
+        "shell_air_contrast": 1.10449,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.69444465637207,
+        "radial_shell_thickness_mm": 0.8278355598449707,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.007845343627929324,
+      "shell_absolute_error_mm": 0.010635559844970666
+    },
+    {
+      "id": "test-combined-shift-022",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05165,
+        "shell_air_contrast": 1.14084,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.841050148010254,
+        "radial_shell_thickness_mm": 0.9558882713317871,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.019559851989745525,
+      "shell_absolute_error_mm": 0.006721728668212856
+    },
+    {
+      "id": "test-combined-shift-023",
+      "regime": "combined-shift",
+      "quality": {
+        "status": "pass",
+        "background_noise_sigma": 0.05716,
+        "shell_air_contrast": 1.06899,
+        "reasons": []
+      },
+      "measurement": {
+        "outer_equivalent_diameter_mm": 11.931212425231934,
+        "radial_shell_thickness_mm": 1.0127527713775635,
+        "valid_rays": 144,
+        "total_rays": 144
+      },
+      "outer_absolute_error_mm": 0.00989757476806652,
+      "shell_absolute_error_mm": 0.013352771377563522
+    }
+  ],
+  "detectors": {
+    "classical": {
+      "overall": {
+        "volumes": 96,
+        "healthy_volumes": 24,
+        "lesions": 84,
+        "matched": 0,
+        "false_positives": 0,
+        "lesion_recall": 0.0,
+        "lesion_precision": 0.0,
+        "false_positives_per_volume": 0.0,
+        "voxel_dice": 0.0
+      },
+      "recall_volume_bootstrap_95_percent": [
+        0.0,
+        0.0
+      ],
+      "breakdown": {
+        "reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 0,
+          "false_positives": 0,
+          "lesion_recall": 0.0,
+          "lesion_precision": 0.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.0
+        },
+        "geometry-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 0,
+          "false_positives": 0,
+          "lesion_recall": 0.0,
+          "lesion_precision": 0.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.0
+        },
+        "artifact-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 0,
+          "false_positives": 0,
+          "lesion_recall": 0.0,
+          "lesion_precision": 0.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.0
+        },
+        "combined-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 0,
+          "false_positives": 0,
+          "lesion_recall": 0.0,
+          "lesion_precision": 0.0,
+          "false_positives_per_volume": 0.0,
+          "voxel_dice": 0.0
+        }
+      },
+      "lesion_breakdown": {
+        "kind": {
+          "inclusion": {
+            "lesions": 28,
+            "matched": 0
+          },
+          "layer-offset": {
+            "lesions": 28,
+            "matched": 0
+          },
+          "void": {
+            "lesions": 28,
+            "matched": 0
+          }
+        },
+        "diameter": {
+          "at least 1.5 mm": {
+            "lesions": 58,
+            "matched": 0
+          },
+          "below 1.5 mm": {
+            "lesions": 26,
+            "matched": 0
+          }
+        }
+      },
+      "p50_ms": 5.618235,
+      "p95_ms": 11.222041,
+      "matched_lesion_diameter_mae_mm": null
+    },
+    "unet": {
+      "overall": {
+        "volumes": 96,
+        "healthy_volumes": 24,
+        "lesions": 84,
+        "matched": 80,
+        "false_positives": 160,
+        "lesion_recall": 0.9523809523809523,
+        "lesion_precision": 0.3333333333333333,
+        "false_positives_per_volume": 1.6666666666666667,
+        "voxel_dice": 0.5812745716643207
+      },
+      "recall_volume_bootstrap_95_percent": [
+        0.9014084507042254,
+        0.9887033963227784
+      ],
+      "breakdown": {
+        "reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 21,
+          "false_positives": 3,
+          "lesion_recall": 1.0,
+          "lesion_precision": 0.875,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.8834841628959276
+        },
+        "geometry-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 20,
+          "false_positives": 3,
+          "lesion_recall": 0.9523809523809523,
+          "lesion_precision": 0.8695652173913043,
+          "false_positives_per_volume": 0.125,
+          "voxel_dice": 0.8110806089343648
+        },
+        "artifact-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 19,
+          "false_positives": 86,
+          "lesion_recall": 0.9047619047619048,
+          "lesion_precision": 0.18095238095238095,
+          "false_positives_per_volume": 3.5833333333333335,
+          "voxel_dice": 0.4460592509782001
+        },
+        "combined-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 20,
+          "false_positives": 68,
+          "lesion_recall": 0.9523809523809523,
+          "lesion_precision": 0.22727272727272727,
+          "false_positives_per_volume": 2.8333333333333335,
+          "voxel_dice": 0.40819783197831977
+        }
+      },
+      "lesion_breakdown": {
+        "kind": {
+          "inclusion": {
+            "lesions": 28,
+            "matched": 28
+          },
+          "layer-offset": {
+            "lesions": 28,
+            "matched": 24
+          },
+          "void": {
+            "lesions": 28,
+            "matched": 28
+          }
+        },
+        "diameter": {
+          "at least 1.5 mm": {
+            "lesions": 58,
+            "matched": 58
+          },
+          "below 1.5 mm": {
+            "lesions": 26,
+            "matched": 22
+          }
+        }
+      },
+      "p50_ms": 63.58577199999999,
+      "p95_ms": 136.98209624999998,
+      "matched_lesion_diameter_mae_mm": 0.16639520938806526
+    },
+    "classical-recall": {
+      "overall": {
+        "volumes": 96,
+        "healthy_volumes": 24,
+        "lesions": 84,
+        "matched": 48,
+        "false_positives": 167,
+        "lesion_recall": 0.5714285714285714,
+        "lesion_precision": 0.22325581395348837,
+        "false_positives_per_volume": 1.7395833333333333,
+        "voxel_dice": 0.13227980105888015
+      },
+      "recall_volume_bootstrap_95_percent": [
+        0.4715710964742348,
+        0.6666666666666666
+      ],
+      "breakdown": {
+        "reference": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 14,
+          "false_positives": 51,
+          "lesion_recall": 0.6666666666666666,
+          "lesion_precision": 0.2153846153846154,
+          "false_positives_per_volume": 2.125,
+          "voxel_dice": 0.25745257452574527
+        },
+        "geometry-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 12,
+          "false_positives": 39,
+          "lesion_recall": 0.5714285714285714,
+          "lesion_precision": 0.23529411764705882,
+          "false_positives_per_volume": 1.625,
+          "voxel_dice": 0.09915328467153285
+        },
+        "artifact-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 13,
+          "false_positives": 33,
+          "lesion_recall": 0.6190476190476191,
+          "lesion_precision": 0.2826086956521739,
+          "false_positives_per_volume": 1.375,
+          "voxel_dice": 0.21853912631703562
+        },
+        "combined-shift": {
+          "volumes": 24,
+          "healthy_volumes": 6,
+          "lesions": 21,
+          "matched": 9,
+          "false_positives": 44,
+          "lesion_recall": 0.42857142857142855,
+          "lesion_precision": 0.16981132075471697,
+          "false_positives_per_volume": 1.8333333333333333,
+          "voxel_dice": 0.07603399433427763
+        }
+      },
+      "lesion_breakdown": {
+        "kind": {
+          "inclusion": {
+            "lesions": 28,
+            "matched": 24
+          },
+          "layer-offset": {
+            "lesions": 28,
+            "matched": 0
+          },
+          "void": {
+            "lesions": 28,
+            "matched": 24
+          }
+        },
+        "diameter": {
+          "at least 1.5 mm": {
+            "lesions": 58,
+            "matched": 37
+          },
+          "below 1.5 mm": {
+            "lesions": 26,
+            "matched": 11
+          }
+        }
+      },
+      "p50_ms": 6.1461760000000005,
+      "p95_ms": 13.321545,
+      "matched_lesion_diameter_mae_mm": 0.20188912974647555
+    }
+  },
+  "metrology_summary": {
+    "total": 96,
+    "quality_rejected": 0,
+    "measurement_coverage": 96,
+    "outer_equivalent_diameter_mae_mm": 0.01660438607851657,
+    "radial_shell_thickness_mae_mm": 0.01753120725234349
+  }
+}

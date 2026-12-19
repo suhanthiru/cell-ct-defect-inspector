@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cell-ct-defect-inspector"
+version = "1.0.0"
+description = "Synthetic battery cell inspection with a reproducible CT-like benchmark"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.12,<2",
+    "torch>=2.8,<3",
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.32,<1",
+    "Pillow>=10,<14",
+    "python-multipart>=0.0.18,<1",
+]
+
+[project.optional-dependencies]
+test = ["httpx>=0.27,<1"]
+
+[tool.setuptools.packages.find]
+include = ["cell_ct*"]
+
+[tool.setuptools.package-data]
+cell_ct = ["static/*"]

@@ -1,0 +1,34 @@
+{
+  "profile": "smoke",
+  "dataset_seed": 43117,
+  "torch_seed": 81343,
+  "threads": 2,
+  "epochs": 4,
+  "training_volumes": 24,
+  "validation_volumes": 12,
+  "samples_per_volume_per_epoch": 6,
+  "parameters": 13809,
+  "best_validation_dice": 0.0,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.377813498179118,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 2,
+      "loss": 1.2871965765953064,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.2670126060644786,
+      "validation_dice": 0.0
+    },
+    {
+      "epoch": 4,
+      "loss": 1.2563212315241497,
+      "validation_dice": 0.0
+    }
+  ]
+}

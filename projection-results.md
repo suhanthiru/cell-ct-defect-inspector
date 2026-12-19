@@ -51,3 +51,5 @@ The first study remains available independently. For the new study, a two-thread
 - [Quality hold in the app](evidence/projection-study/projection-quality-hold.png) shows the projection fixture withheld when acquisition noise exceeds the gate.
 
 Seven focused tests verify the analytic line integral, reconstructed attenuation, valid repeat exposures, fixture quality, split isolation, the checkpoint guard, and the interval statistic. A headless Chromium test verified the new viewer with both detector settings and the low-dose hold.
+
+A fresh held-out acquisition from the saved lock reproduced the test manifest, all 192 detector masks, detector metrics, paired bootstrap intervals and repeat-exposure measurements exactly. Wall times were measured separately on each run.
